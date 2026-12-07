@@ -1,0 +1,133 @@
+# SurveyHub
+
+**안드로이드 태블릿에서 오프라인으로 설문을 받고, 블루투스로 수집합니다.**
+
+[English](README.md)
+
+환자는 대기실의 키오스크 태블릿에서 설문지를 작성합니다. 완료된 설문은
+태블릿에 저장된 뒤 블루투스 저전력(BLE)으로 직원용 **허브(Hub)** 태블릿에
+전송되고, 허브에서 채점된 다음 스프레드시트로 내보내집니다. 이 시스템은
+Wi-Fi, 인터넷, 서버를 전혀 사용하지 않으므로 환자 데이터는 진료실의
+태블릿과 사용자가 지정한 내보내기 폴더 밖으로 나가지 않습니다.
+
+이 저장소는 저희 논문(아래 인용 참조)과 함께 공개하는 참조 구현입니다.
+완성된 제품이 아니라 **각자 상황에 맞게 고쳐 쓰는 출발점**입니다. 어느 진료과,
+어떤 설문지, 어떤 안드로이드 태블릿에도 적용할 수 있습니다.
+
+```
+ patient tablets (kiosk)            Hub tablet (staff)
+ ┌──────────┐                     ┌────────────────────┐
+ │ survey   │ ── Bluetooth LE ──▶ │ score · dashboard  │ ──▶ exports/2025-01-06/
+ │ (offline)│ ◀── patient list ── │ roster import      │       surveyhub_2025-01-06.xlsx
+ └──────────┘                     └────────────────────┘ ◀── imports/2025-01-06_roster.csv
+```
+
+## 구성 요소
+
+- **JSON으로 정의하는 설문.** [`config/surveys/`](config/surveys)에 설문지마다
+  파일 하나가 있으며, 문항, 응답 선택지, 언어, 채점 방식을 담고 있습니다.
+  태블릿은 이 파일로 화면을 그리고, 허브는 채점하며, 내보내기 파일은 이 파일로
+  라벨을 붙입니다. 설문을 추가하려면 파일 하나만 추가하면 됩니다.
+- **두 가지 언어.** UI, 설문, 문서 전체가 영어와 한국어를 지원합니다. 다른
+  언어는 각 파일에 키 하나만 추가하면 됩니다.
+- **두 개의 앱.** `patient`(키오스크)와 `hub`(직원용 대시보드)이며, Kotlin과
+  Jetpack Compose로 작성했습니다.
+- **종단 간 암호화 전송**(AES-GCM). 키는 배포 환경마다 새로 생성됩니다.
+- **선택 사항인 중계(릴레이) 메시.** 허브의 통신 범위 밖에 있는 태블릿은 다른
+  태블릿을 거쳐 데이터를 전달합니다([docs/ko/MESH.md](docs/ko/MESH.md)).
+- **하드웨어 없이 돌아가는 테스트.** 채점, 환자 명단 가져오기, 내보내기,
+  블루투스 프로토콜, 다중 홉 메시 시나리오를 모두 노트북에서 실행할 수 있습니다.
+
+예시 설문지 6종(소아 수면 및 두통)이 포함되어 있습니다. 2종은 문항 문구까지
+포함합니다. 4종은 라이선스가 필요한 설문지이므로 구조와 공식 채점 방식만
+포함하고, 원본을 구할 수 있는 링크를 달아 두었습니다.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)를 참조하십시오.
+
+## 빠른 시작
+
+[Android Studio](https://developer.android.com/studio)(또는 JDK 17 이상과
+Android SDK)가 필요하고, 실제로 운용하려면 Android 12 이상 태블릿이 2대 이상
+필요합니다.
+
+```bash
+git clone https://github.com/pedneuro-snubh/survey-hub.git
+cd survey-hub
+
+# 1. Run the tests (no tablets needed)
+./gradlew :protocol:test :transport:test :core:testDebugUnitTest :hub:testDebugUnitTest
+
+# 2. See the survey screens in your browser
+python3 tools/preview.py      # open the printed URL
+
+# 3. Build both apps
+./gradlew :patient:assembleDebug :hub:assembleDebug
+```
+
+첫 빌드 때 배포 환경용 무작위 암호화 키가 담긴 `keys.properties`가 생성됩니다.
+허브와 모든 환자 태블릿은 **같은 체크아웃에서** 빌드하고, 이 파일은 반드시
+백업해 두십시오([docs/ko/SECURITY.md](docs/ko/SECURITY.md)).
+
+이후 태블릿을 USB로 연결한 상태에서 다음을 진행합니다.
+
+1. 앱 설치: `tools/install.sh hub`, 이어서 `tools/install.sh patient`.
+2. 각 환자 태블릿에서 직원 PIN(`config/clinic.json`에서 바꾸기 전까지는
+   `0000`)을 입력하고 태블릿 번호(1, 2, 3, …)를 선택합니다.
+3. 허브에서 **⚙ 설정**(⚙ Settings)을 열고 **작업 폴더 선택**(Choose work
+   folder)을 누릅니다. 허브는 그 안의 `imports/`와 `exports/`를 사용합니다.
+4. 환자 명단(로스터)을 `imports/`에 복사합니다. 시험 운용이라면 합성 명단을
+   만드십시오: `python3 tools/make_synthetic_roster.py --out examples/`
+   ([예시](examples/2025-01-06_roster.csv)).
+5. 허브에서 **명단 적용**(Apply roster)을 누릅니다. 1분 정도면 모든 태블릿에
+   명단이 전달됩니다. 태블릿에 환자 번호를 입력하고 설문을 작성한 뒤 허브
+   대시보드가 초록색으로 바뀌는지 확인하십시오.
+
+## 내 환경에 맞추기
+
+| 하고 싶은 일 | 변경할 곳 | 안내서 |
+|---|---|---|
+| 직접 만든 설문지 사용 | `config/surveys/<CODE>.json` 추가 | [ADDING_A_SURVEY](docs/ko/ADDING_A_SURVEY.md) |
+| 환자 유형별로 설문 묶기 | `config/survey-sets.json` | [CONFIGURATION](docs/ko/CONFIGURATION.md) |
+| EMR의 명단 열 이름에 맞추기 | `config/clinic.json`의 `roster` | [CONFIGURATION](docs/ko/CONFIGURATION.md) |
+| 태블릿 수, PIN, 언어 변경 | `config/clinic.json` | [CONFIGURATION](docs/ko/CONFIGURATION.md) |
+| 다른 태블릿 사용 | | [DEVICES](docs/ko/DEVICES.md) |
+| 더 넓은 공간 지원 | `config/clinic.json`의 `mesh` | [MESH](docs/ko/MESH.md) |
+| 코드 구조 이해 | | [ARCHITECTURE](docs/ko/ARCHITECTURE.md) |
+
+`config/` 아래의 모든 내용은 빌드할 때 두 앱에 함께 패키징되므로, 변경한 뒤에는
+다시 빌드하고 다시 설치해야 합니다.
+
+## 저장소 구조
+
+```
+config/       surveys, survey sets, clinic settings (shared by both apps)
+protocol/     wire messages, encryption, chunking (pure Kotlin)
+transport/    Bluetooth LE + in-memory loopback, relay mesh
+core/         survey model and scoring, roster import, export, database
+patient/      kiosk app: login, survey WebView, Bluetooth peripheral
+hub/          staff app: dashboard, roster import, export, Bluetooth central
+tools/        browser preview, synthetic roster, installer, checks
+examples/     synthetic roster (made-up patients only)
+docs/         guides (English; Korean in docs/ko/)
+```
+
+## 데이터 보호 요약
+
+응답은 먼저 태블릿에 저장되고, 암호화되어 전송되며, **허브가 수신을 확인하면
+태블릿에서 삭제됩니다**. 허브는 해당 날짜의 내보내기 폴더를 삭제할 때까지
+응답을 보관하며, 폴더를 삭제하면 허브에서도 그 데이터가 삭제됩니다. 점수는
+허브에서만 계산하고 표시하며, 환자에게는 절대 보여 주지 않습니다. 이슈와 풀
+리퀘스트에는 합성 데이터만 사용하십시오. 자세한 내용은
+[docs/ko/SECURITY.md](docs/ko/SECURITY.md)에 있습니다. 이 소프트웨어는 인증받은
+의료기기가 아니며, 기관별 승인(IRB, 개인정보 보호, 설문지 라이선스)은 사용자가
+책임져야 합니다.
+
+## 인용
+
+연구에 SurveyHub를 사용하신다면 다음 논문을 인용해 주십시오.
+
+> *논문이 게재되면 인용 정보를 추가할 예정입니다.*
+
+## 라이선스
+
+코드: [MIT](LICENSE). 설문지 문구의 권리는 각 저작자에게 있습니다.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)를 참조하십시오.

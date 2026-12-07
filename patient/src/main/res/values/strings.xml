@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">SurveyHub</string>
+    <string name="pick_tablet_title">Choose this tablet\'s number</string>
+    <string name="pick_tablet_hint">Patient tablet 1–%1$d (asked once per install)</string>
+    <string name="tablet_n">Tablet %1$d</string>
+    <string name="login_title">SurveyHub</string>
+    <string name="patient_id">Patient ID</string>
+    <string name="start">Start</string>
+    <string name="patient_not_found">Patient not found. The patient list may not have arrived yet (⚙ Staff → Sync now).</string>
+    <string name="unknown_survey_set">Survey set \"%1$s\" is not defined in this app\'s configuration.</string>
+    <string name="staff">⚙ Staff</string>
+    <string name="roster_none">No patient list yet; waiting for the Hub</string>
+    <string name="roster_summary">List: %1$s</string>
+    <string name="roster_date_count">%1$s (%2$d)</string>
+    <string name="tablet_status">Tablet %1$d · %2$s</string>
+    <string name="close">Close</string>
+    <string name="staff_title">Staff</string>
+    <string name="staff_auth_title">Staff sign-in</string>
+    <string name="pin">PIN</string>
+    <string name="ok">OK</string>
+    <string name="wrong_pin">Wrong PIN</string>
+    <string name="tablet_number">Tablet number: %1$d</string>
+    <string name="roster_empty">Patient list: none received</string>
+    <string name="roster_info">Patient list: %1$d patients · %2$s</string>
+    <string name="roster_group">%1$s — %2$d</string>
+    <string name="sync_now">Sync now (patient list)</string>
+    <string name="syncing">Syncing… (waiting for the Hub)</string>
+    <string name="sync_ok">Synced</string>
+    <string name="sync_failed">Sync failed: check the Hub is on, Bluetooth is on, and it is nearby</string>
+    <string name="unpin">Unpin screen</string>
+    <string name="pin_screen">Pin screen (this app only)</string>
+    <string name="date_unknown">no date</string>
+    <string name="notif_title">SurveyHub patient tablet</string>
+    <string name="notif_text">Waiting for the Hub…</string>
+</resources>

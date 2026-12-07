@@ -1,0 +1,58 @@
+/* Patient survey screen. Large tap targets: tablets are used by parents and
+   children, often standing. Change the colours in :root to restyle. */
+:root {
+  --accent: #1b6fd1;
+  --accent-soft: #e7f0fb;
+  --bad: #c92a2a;
+  --bad-soft: #fff0f0;
+  --ink: #212529;
+  --muted: #6c757d;
+  --line: #dee2e6;
+  --bg: #f6f7f9;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 16px 20px 120px; }
+
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.progress { color: var(--muted); font-size: 0.9em; }
+.lang { display: flex; gap: 6px; }
+.chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 0.85em; }
+.chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+h1 { font-size: 1.5em; margin: 16px 0 8px; }
+h2 { font-size: 1.1em; margin: 28px 0 8px; color: var(--accent); }
+.instructions { color: var(--muted); }
+.licensed { background: #fff8e1; border: 1px solid #ffe08a; border-radius: 8px; padding: 10px 14px; font-size: 0.9em; }
+
+.item { background: #fff; border: 2px solid transparent; border-radius: 12px; padding: 14px 16px; margin: 10px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.item.bad { border-color: var(--bad); background: var(--bad-soft); }
+.item.over { border-color: var(--bad); }
+.q { font-weight: 600; margin-bottom: 10px; }
+.note { margin: 18px 0 6px; padding: 10px 14px; border-left: 4px solid var(--accent); background: var(--accent-soft); font-weight: 600; }
+.hint { color: var(--muted); font-size: 0.85em; margin-bottom: 6px; }
+
+.options { display: flex; flex-wrap: wrap; gap: 8px; }
+.opt { flex: 1 1 140px; min-height: 52px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 10px; background: #fff; font: inherit; font-size: 0.95em; text-align: center; }
+.opt.on { border-color: var(--accent); background: var(--accent); color: #fff; font-weight: 600; }
+.opt:disabled { opacity: 0.4; }
+
+.inputs { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.inputs input[type=text], .inputs input[type=time] { font: inherit; padding: 10px 12px; border: 2px solid var(--line); border-radius: 10px; min-width: 120px; }
+.inputs input.short { width: 90px; min-width: 0; }
+.inputs input:disabled { background: #eee; }
+.unit { color: var(--muted); }
+.none { display: flex; align-items: center; gap: 6px; font-size: 0.95em; }
+.none input { width: 24px; height: 24px; }
+
+.messages .error, .item .error { color: var(--bad); font-weight: 600; margin-top: 8px; }
+
+.bottom { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 12px; padding: 12px 20px; background: #fff; border-top: 1px solid var(--line); }
+.bottom button { flex: 1; }
+button.primary, button.secondary { min-height: 56px; border: 0; border-radius: 12px; font: inherit; font-weight: 700; }
+button.primary { background: var(--accent); color: #fff; }
+button.secondary { background: #e9ecef; color: var(--ink); }
+button.secondary:disabled { opacity: 0.4; }
+
+.done { text-align: center; padding-top: 15vh; }
+.done .big { padding: 0 48px; font-size: 1.2em; margin: 24px 0 8px; }

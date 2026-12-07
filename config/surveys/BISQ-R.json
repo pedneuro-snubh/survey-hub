@@ -1,0 +1,1361 @@
+{
+  "schema": 1,
+  "code": "BISQ-R",
+  "version": "version Jan 2020",
+  "title": {
+    "en": "Brief Infant Sleep Questionnaire – Revised (BISQ-R)",
+    "ko": "영아 수면 간이 설문지 개정판 (BISQ-R)"
+  },
+  "citation": [
+    "Mindell JA, Gould RA, Tikotzky L, Leichman ES, Walters RM. Norm-referenced scoring system for the Brief Infant Sleep Questionnaire – Revised (BISQ-R). Sleep Med. 2019;63:106-114. doi:10.1016/j.sleep.2019.05.010",
+    "Form: Avi Sadeh, D.Sc., Jodi A. Mindell, Ph.D., and Liat Tikotzky, Ph.D. Brief Infant Sleep Questionnaire – Revised, version Jan 2020. https://www.babysleep.com/bisq/"
+  ],
+  "license": {
+    "textIncluded": true,
+    "url": "https://www.babysleep.com/bisq/",
+    "note": {
+      "en": "Item wording: Avi Sadeh, D.Sc., Jodi A. Mindell, Ph.D., and Liat Tikotzky, Ph.D., Brief Infant Sleep Questionnaire – Revised, version Jan 2020. © Pediatric Sleep Council. The developers state: \"The BISQ-R is free for use and publicly available, although the original copyright must be maintained.\" This text is NOT covered by this repository's MIT licence. BISQ-R scores are calculated by the BISQ-R team (\"Scores are for research purposes only and are not for individual dissemination or clinical use\"), so this file defines no scores. No official Korean translation is listed by the developers; the Korean interface shows the English wording.",
+      "ko": "문항 문구: Avi Sadeh, Jodi A. Mindell, Liat Tikotzky, Brief Infant Sleep Questionnaire – Revised (2020년 1월판). © Pediatric Sleep Council. 개발자는 \"원 저작권 표시를 유지하는 조건으로 자유롭게 사용 가능\"하다고 밝히고 있으며, 이 문구는 저장소의 MIT 라이선스 적용 대상이 아닙니다. BISQ-R 점수는 개발팀이 산출하므로 이 파일에는 채점 규칙이 없습니다. 개발자가 공인한 한국어판이 없어 한국어 화면에서도 영어 문구가 표시됩니다."
+    }
+  },
+  "sections": [
+    {
+      "id": "family",
+      "title": {
+        "en": "Please answer a few questions about your family."
+      },
+      "items": [
+        {
+          "id": "F1",
+          "type": "choice",
+          "number": "1.",
+          "text": {
+            "en": "What is your relationship to your child?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Mother"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Father"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Grandparent"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Other"
+              }
+            }
+          ]
+        },
+        {
+          "id": "F2",
+          "type": "choice",
+          "number": "2.",
+          "text": {
+            "en": "What is the highest degree that you completed?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Less than high school/secondary"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "High school/secondary"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "College/university"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Graduate (e.g., MS, MD, JD, Ph.D.)"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Prefer not to answer"
+              }
+            }
+          ]
+        },
+        {
+          "id": "F3",
+          "type": "number",
+          "number": "3.",
+          "text": {
+            "en": "How old is your child (in months)?"
+          },
+          "min": 0,
+          "max": 72,
+          "unit": {
+            "en": "months"
+          }
+        },
+        {
+          "id": "F4",
+          "type": "choice",
+          "number": "4.",
+          "text": {
+            "en": "Was your child premature (born before 37 weeks' gestation)?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Yes"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "No"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "I don't know"
+              }
+            }
+          ]
+        },
+        {
+          "id": "F5",
+          "type": "choice",
+          "number": "5.",
+          "text": {
+            "en": "My child's biological sex is"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Male"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Female"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Intersex"
+              }
+            }
+          ]
+        },
+        {
+          "id": "F6",
+          "type": "text",
+          "number": "6.",
+          "text": {
+            "en": "In which country/region do you currently reside?"
+          }
+        },
+        {
+          "id": "F7",
+          "type": "choice",
+          "number": "7.",
+          "text": {
+            "en": "How many nights per week are you involved with your child at bedtime and/or overnight?"
+          },
+          "options": [
+            {
+              "value": "0",
+              "label": {
+                "en": "0"
+              }
+            },
+            {
+              "value": "1",
+              "label": {
+                "en": "1"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "2"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "3"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "4"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "5"
+              }
+            },
+            {
+              "value": "6",
+              "label": {
+                "en": "6"
+              }
+            },
+            {
+              "value": "7",
+              "label": {
+                "en": "7"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "title": {
+        "en": "Please think about your child's sleep during the past two weeks in answering the following questions."
+      },
+      "items": [
+        {
+          "id": "Q1",
+          "type": "time",
+          "number": "1.",
+          "text": {
+            "en": "What time do you usually start your child's bedtime routine (start getting your child ready for bed)?"
+          }
+        },
+        {
+          "id": "Q2",
+          "type": "multi",
+          "number": "2.",
+          "text": {
+            "en": "Which of the following usually occurs on most nights for your child in the hour before bedtime? (check all that apply)"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Bath"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Brush teeth"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Massage"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Play"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Read books/being read to"
+              }
+            },
+            {
+              "value": "6",
+              "label": {
+                "en": "Cuddle"
+              }
+            },
+            {
+              "value": "7",
+              "label": {
+                "en": "Rock"
+              }
+            },
+            {
+              "value": "8",
+              "label": {
+                "en": "Say prayers"
+              }
+            },
+            {
+              "value": "9",
+              "label": {
+                "en": "Watch television"
+              }
+            },
+            {
+              "value": "10",
+              "label": {
+                "en": "Sing songs"
+              }
+            },
+            {
+              "value": "11",
+              "label": {
+                "en": "Have dinner or a snack"
+              }
+            },
+            {
+              "value": "12",
+              "label": {
+                "en": "Listen to music"
+              }
+            },
+            {
+              "value": "13",
+              "label": {
+                "en": "Have a bottle, drink, or nurse"
+              }
+            },
+            {
+              "value": "14",
+              "label": {
+                "en": "Use or watch smartphone, tablet, or other electronics"
+              }
+            },
+            {
+              "value": "15",
+              "label": {
+                "en": "Run around"
+              }
+            },
+            {
+              "value": "16",
+              "label": {
+                "en": "Other"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q3",
+          "type": "choice",
+          "number": "3.",
+          "text": {
+            "en": "In a typical week, how often does your child have the exact same bedtime routine?"
+          },
+          "options": [
+            {
+              "value": "0",
+              "label": {
+                "en": "0"
+              }
+            },
+            {
+              "value": "1",
+              "label": {
+                "en": "1"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "2"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "3"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "4"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "5"
+              }
+            },
+            {
+              "value": "6",
+              "label": {
+                "en": "6"
+              }
+            },
+            {
+              "value": "7",
+              "label": {
+                "en": "7"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q4",
+          "type": "choice",
+          "number": "4.",
+          "text": {
+            "en": "As part of your child's bedtime routine, does your child usually breastfeed or drink breastmilk?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Yes"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "No"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q5",
+          "type": "choice",
+          "number": "5.",
+          "text": {
+            "en": "In which room does your child usually fall asleep at bedtime?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "In his/her own room"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "In parents' room"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "In sibling's or other bedroom"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "In another room of the house"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q6",
+          "type": "choice",
+          "number": "6.",
+          "text": {
+            "en": "Where does your child usually fall asleep at bedtime?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Crib"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Own bed (any size)"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Parents' bed"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Co-sleeper (attached to parents' bed)"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Bassinet/infant seat"
+              }
+            },
+            {
+              "value": "6",
+              "label": {
+                "en": "Swing/stroller"
+              }
+            },
+            {
+              "value": "7",
+              "label": {
+                "en": "Parent's/adult's arms"
+              }
+            },
+            {
+              "value": "8",
+              "label": {
+                "en": "Other"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q7",
+          "type": "choice",
+          "number": "7.",
+          "text": {
+            "en": "How does your child usually fall asleep at bedtime?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "While being held or rocked"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "With an adult in the room, but not being held or rocked"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "On own (without an adult in the room)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q8",
+          "type": "choice",
+          "number": "8.",
+          "text": {
+            "en": "At bedtime, does your child usually fall asleep while breastfeeding, bottle feeding, or drinking from a sippy cup?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Yes"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "No"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q9",
+          "type": "choice",
+          "number": "9.",
+          "text": {
+            "en": "Does your child usually fall asleep at bedtime with a pacifier?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Yes"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "No"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "type": "choice",
+          "number": "10.",
+          "text": {
+            "en": "Are there usually electronics (e.g., television, smartphone, or tablet) on in the room while your child falls asleep at bedtime?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Yes"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "No"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "type": "choice",
+          "number": "11.",
+          "text": {
+            "en": "Who puts your child to bed at bedtime?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Only mother"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Usually mother"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Two parents equally"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Usually father/partner"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Only father/partner"
+              }
+            },
+            {
+              "value": "6",
+              "label": {
+                "en": "Usually someone else"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "type": "time",
+          "number": "12.",
+          "text": {
+            "en": "What time do you usually put your child to bed at night (lights out)?"
+          }
+        },
+        {
+          "id": "Q13",
+          "type": "choice",
+          "number": "13.",
+          "text": {
+            "en": "In a typical week, how often does your child have the same bedtime (within 15 minutes)?"
+          },
+          "options": [
+            {
+              "value": "0",
+              "label": {
+                "en": "0"
+              }
+            },
+            {
+              "value": "1",
+              "label": {
+                "en": "1"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "2"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "3"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "4"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "5"
+              }
+            },
+            {
+              "value": "6",
+              "label": {
+                "en": "6"
+              }
+            },
+            {
+              "value": "7",
+              "label": {
+                "en": "7"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q14",
+          "type": "choice",
+          "number": "14.",
+          "text": {
+            "en": "Typically, how difficult is bedtime?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Very easy"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Somewhat easy"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Neither easy nor difficult"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Somewhat difficult"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Very difficult"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q15",
+          "type": "duration",
+          "number": "15.",
+          "text": {
+            "en": "How long does it usually take your child to fall asleep?"
+          }
+        },
+        {
+          "id": "Q16",
+          "type": "choice",
+          "number": "16.",
+          "text": {
+            "en": "In what room does your child sleep for most of the night?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "In his/her own room"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "In parents' room"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "In sibling's or other bedroom"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "In another room of the house"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q17",
+          "type": "choice",
+          "number": "17.",
+          "text": {
+            "en": "Where does your child sleep for most of the night?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Crib"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Own bed (any size)"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Parents' bed"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Co-sleeper (attached to parents' bed)"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Bassinet/infant seat"
+              }
+            },
+            {
+              "value": "6",
+              "label": {
+                "en": "Swing/stroller"
+              }
+            },
+            {
+              "value": "7",
+              "label": {
+                "en": "Other"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q18",
+          "type": "choice",
+          "number": "18.",
+          "text": {
+            "en": "In what position does your child sleep most of the time?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "On his/her belly"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "On his/her side"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "On his/her back"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q19",
+          "type": "number",
+          "number": "19.",
+          "text": {
+            "en": "How many times does your child usually wake during the night?"
+          },
+          "min": 0,
+          "max": 30,
+          "unit": {
+            "en": "times per night"
+          }
+        },
+        {
+          "id": "Q20",
+          "type": "multi",
+          "number": "20.",
+          "text": {
+            "en": "When your child wakes up during the night, what do you usually do? (check all that apply)"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Pick up my child and hold/rock him/her until child falls asleep"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Pick up my child and put him/her back down while still awake"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Rub or pat my child but do not pick up or take out of crib/bed"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Lie next to my child in his/her room/bed"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Bottle feed or give a sippy cup to put my child back to sleep"
+              }
+            },
+            {
+              "value": "6",
+              "label": {
+                "en": "Breastfeed/nurse my child back to sleep"
+              }
+            },
+            {
+              "value": "7",
+              "label": {
+                "en": "Give my child a pacifier"
+              }
+            },
+            {
+              "value": "8",
+              "label": {
+                "en": "Change diaper"
+              }
+            },
+            {
+              "value": "9",
+              "label": {
+                "en": "Comfort my child verbally but don't pick up my child or take out of crib/bed"
+              }
+            },
+            {
+              "value": "10",
+              "label": {
+                "en": "Bring child into my bed"
+              }
+            },
+            {
+              "value": "11",
+              "label": {
+                "en": "Let my child cry and fall back to sleep by him/herself"
+              }
+            },
+            {
+              "value": "12",
+              "label": {
+                "en": "Give my child a few minutes to see if he/she falls back to sleep"
+              }
+            },
+            {
+              "value": "13",
+              "label": {
+                "en": "Play with my child, watch TV, or use/show smartphone/tablet"
+              }
+            },
+            {
+              "value": "14",
+              "label": {
+                "en": "Sing to my child"
+              }
+            },
+            {
+              "value": "15",
+              "label": {
+                "en": "None of these"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q21",
+          "type": "choice",
+          "number": "21.",
+          "text": {
+            "en": "Who responds when your child wakes up during the night?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Only mother"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Usually mother"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Two parents equally"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Usually father/partner"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Only father/partner"
+              }
+            },
+            {
+              "value": "6",
+              "label": {
+                "en": "Usually someone else"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q22",
+          "type": "duration",
+          "number": "22.",
+          "text": {
+            "en": "How much total time during the NIGHT is your child usually awake (between when your child goes to bed and wakes for the day)?"
+          }
+        },
+        {
+          "id": "Q23",
+          "type": "duration",
+          "number": "23.",
+          "text": {
+            "en": "What is the longest stretch of time that your child is asleep during the NIGHT without waking up?"
+          }
+        },
+        {
+          "id": "Q24",
+          "type": "choice",
+          "number": "24.",
+          "text": {
+            "en": "Does your child snore during sleep?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Never (or only when sick or has a cold)"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Only occasionally"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Less than 3 times a week"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "3 times a week or more"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q25",
+          "type": "time",
+          "number": "25.",
+          "text": {
+            "en": "What time does your child wake up in the morning?"
+          }
+        },
+        {
+          "id": "Q26",
+          "type": "duration",
+          "number": "26.",
+          "text": {
+            "en": "How much total time does your child spend sleeping during the NIGHT (between when your child goes to bed and wakes for the day)?"
+          }
+        },
+        {
+          "id": "Q27",
+          "type": "choice",
+          "number": "27.",
+          "text": {
+            "en": "Where does your child usually wake up in the morning?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Crib"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Own bed (any size)"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Parents' bed"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Co-sleeper (attached to parents' bed)"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Bassinet/infant seat"
+              }
+            },
+            {
+              "value": "6",
+              "label": {
+                "en": "Swing/stroller"
+              }
+            },
+            {
+              "value": "7",
+              "label": {
+                "en": "Other"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q28",
+          "type": "choice",
+          "number": "28.",
+          "text": {
+            "en": "How well does your child usually sleep at night?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Very well"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Well"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Fairly well"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Poorly"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Very poorly"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q29",
+          "type": "choice",
+          "number": "29.",
+          "text": {
+            "en": "How would you rate your child's mood when he/she wakes up in the morning?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Very happy"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Somewhat happy"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Neutral"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Somewhat fussy"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Very fussy"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q30",
+          "type": "number",
+          "number": "30.",
+          "text": {
+            "en": "On a typical DAY, how many naps does your child take (between when your child wakes for the day and goes to bed at night)?"
+          },
+          "min": 0,
+          "max": 10,
+          "unit": {
+            "en": "naps"
+          }
+        },
+        {
+          "id": "Q31",
+          "type": "duration",
+          "number": "31.",
+          "text": {
+            "en": "How much total time does your child spend sleeping during the DAY (between when your child wakes for the day and goes to bed at night)?"
+          }
+        },
+        {
+          "id": "Q32",
+          "type": "choice",
+          "number": "32.",
+          "text": {
+            "en": "Do you consider your child's sleep a problem?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Not a problem at all"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "A very small problem"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "A small problem"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "A moderate problem"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "A serious problem"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Q33",
+          "type": "choice",
+          "number": "33.",
+          "text": {
+            "en": "How confident do you feel about managing your child's sleep?"
+          },
+          "options": [
+            {
+              "value": "1",
+              "label": {
+                "en": "Very confident"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Somewhat confident"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Neutral"
+              }
+            },
+            {
+              "value": "4",
+              "label": {
+                "en": "Somewhat unsure"
+              }
+            },
+            {
+              "value": "5",
+              "label": {
+                "en": "Very unsure"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scores": []
+}

@@ -1,0 +1,22 @@
+{
+  "patientTablets": 4,
+  "defaultLanguage": "en",
+  "languages": ["en", "ko"],
+  "exportLanguage": "en",
+  "adminPin": "0000",
+  "roster": {
+    "patientId": ["patient_id", "patient id", "mrn", "환자번호"],
+    "name": ["name", "patient_name", "환자명", "이름"],
+    "surveySet": ["survey_set", "survey set", "설문세트", "설문"],
+    "clinicDate": ["clinic_date", "date", "진료일"],
+    "clinician": ["clinician", "doctor", "담당의"],
+    "language": ["language", "lang", "언어"]
+  },
+  "mesh": {
+    "enabled": false,
+    "maxHops": 4,
+    "relayQueueLimit": 200,
+    "routeTtlSeconds": 60,
+    "ignoreHubBelowRssi": null
+  }
+}

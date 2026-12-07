@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "code": "PED-MIDAS",
+  "version": "6 items",
+  "title": {
+    "en": "Pediatric Migraine Disability Assessment (PedMIDAS)",
+    "ko": "소아 편두통 장애 평가 (PedMIDAS)"
+  },
+  "citation": [
+    "Hershey AD, Powers SW, Vockell AL, LeCates S, Kabbouche MA, Maynard MK. PedMIDAS: development of a questionnaire to assess disability of migraines in children. Neurology. 2001;57(11):2034-2039. doi:10.1212/WNL.57.11.2034"
+  ],
+  "license": {
+    "textIncluded": false,
+    "url": "https://www.cincinnatichildrens.org/service/h/headache-center/pedmidas",
+    "note": {
+      "en": "The wording of this instrument is copyrighted by Cincinnati Children's Hospital Medical Center and is not included in this repository. This file contains only the structure and the official scoring. Request the tool from Cincinnati Children's Innovation Ventures (Innovation.Ventures@cchmc.org). Once you hold permission, paste the official wording into the empty \"text\" and \"label\" fields.",
+      "ko": "이 설문의 문구는 Cincinnati Children's Hospital Medical Center의 저작물이므로 이 저장소에 포함하지 않았습니다. 이 파일에는 구조와 공식 채점 방식만 들어 있습니다. 사용 허가를 받은 뒤 비어 있는 \"text\"·\"label\" 칸에 공식 문구를 붙여 넣으세요."
+    }
+  },
+  "sections": [
+    {
+      "id": "main",
+      "items": [
+        {
+          "id": "1",
+          "type": "number",
+          "number": "1.",
+          "text": {},
+          "min": 0,
+          "max": 90,
+          "unit": {
+            "en": "days",
+            "ko": "일"
+          }
+        },
+        {
+          "id": "2",
+          "type": "number",
+          "number": "2.",
+          "text": {},
+          "min": 0,
+          "max": 90,
+          "unit": {
+            "en": "days",
+            "ko": "일"
+          }
+        },
+        {
+          "id": "3",
+          "type": "number",
+          "number": "3.",
+          "text": {},
+          "min": 0,
+          "max": 90,
+          "unit": {
+            "en": "days",
+            "ko": "일"
+          }
+        },
+        {
+          "id": "4",
+          "type": "number",
+          "number": "4.",
+          "text": {},
+          "min": 0,
+          "max": 90,
+          "unit": {
+            "en": "days",
+            "ko": "일"
+          }
+        },
+        {
+          "id": "5",
+          "type": "number",
+          "number": "5.",
+          "text": {},
+          "min": 0,
+          "max": 90,
+          "unit": {
+            "en": "days",
+            "ko": "일"
+          }
+        },
+        {
+          "id": "6",
+          "type": "number",
+          "number": "6.",
+          "text": {},
+          "min": 0,
+          "max": 90,
+          "unit": {
+            "en": "days",
+            "ko": "일"
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "school",
+      "label": {
+        "en": "Items 1-3 (school) together cannot exceed 90 days",
+        "ko": "1~3번(학교)의 합은 90일을 넘을 수 없습니다"
+      },
+      "items": [
+        "1",
+        "2",
+        "3"
+      ],
+      "maxSum": 90
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Item 4 (home) cannot exceed 90 days",
+        "ko": "4번(집)은 90일을 넘을 수 없습니다"
+      },
+      "items": [
+        "4"
+      ],
+      "maxSum": 90
+    },
+    {
+      "id": "activities",
+      "label": {
+        "en": "Items 5-6 (activities) together cannot exceed 90 days",
+        "ko": "5~6번(활동)의 합은 90일을 넘을 수 없습니다"
+      },
+      "items": [
+        "5",
+        "6"
+      ],
+      "maxSum": 90
+    }
+  ],
+  "scores": [
+    {
+      "key": "total",
+      "label": {
+        "en": "Total disability days",
+        "ko": "총 장애 일수"
+      },
+      "method": "sum"
+    }
+  ]
+}

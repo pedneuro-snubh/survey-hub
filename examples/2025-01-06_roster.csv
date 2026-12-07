@@ -1,0 +1,13 @@
+patient_id,name,survey_set,clinic_date,clinician,language
+T0001,Alice Test,child-under6,2025-01-06,Dr. Park,en
+T0002,Ben Test,child-6plus-headache,2025-01-06,Dr. Kim,ko
+T0003,Cara Test,child-under6-headache,2025-01-06,Dr. Lee,
+T0004,Dan Test,child-under6-headache,2025-01-06,Dr. Kim,en
+T0005,Eve Test,child-under6-headache,2025-01-06,Dr. Kim,ko
+T0006,Finn Test,child-under6-headache,2025-01-06,Dr. Park,en
+T0007,Gina Test,child-under6-headache,2025-01-06,Dr. Lee,
+T0008,Hugo Test,child-under6,2025-01-06,Dr. Park,en
+T0009,Iris Test,child-6plus-headache,2025-01-06,Dr. Kim,en
+T0010,Jon Test,child-6plus,2025-01-06,Dr. Park,
+T0011,Kai Test,child-6plus,2025-01-06,Dr. Lee,
+T0012,Lena Test,child-under6,2025-01-06,Dr. Lee,

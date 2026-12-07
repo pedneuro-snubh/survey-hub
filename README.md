@@ -1,0 +1,129 @@
+# SurveyHub
+
+**Offline questionnaires on Android tablets, collected over Bluetooth.**
+
+[한국어](README.ko.md)
+
+Patients fill in questionnaires on kiosk tablets in the waiting room. Each
+finished survey is stored on the tablet, sent to a staff **Hub** tablet over
+Bluetooth Low Energy, scored there, and exported as a spreadsheet. The system
+uses no Wi-Fi, no internet and no server, so patient data never leaves the
+room's tablets and the export folder you choose.
+
+This repository is the reference implementation that accompanies our paper
+(citation below). It is meant as a **starting point you adapt**, not a
+finished product: any department, any questionnaires, any Android tablets.
+
+```
+ patient tablets (kiosk)            Hub tablet (staff)
+ ┌──────────┐                     ┌────────────────────┐
+ │ survey   │ ── Bluetooth LE ──▶ │ score · dashboard  │ ──▶ exports/2025-01-06/
+ │ (offline)│ ◀── patient list ── │ roster import      │       surveyhub_2025-01-06.xlsx
+ └──────────┘                     └────────────────────┘ ◀── imports/2025-01-06_roster.csv
+```
+
+## What you get
+
+- **Surveys as JSON.** One file per questionnaire in [`config/surveys/`](config/surveys)
+  holds the items, answer options, languages and scoring. The tablet renders it,
+  the Hub scores it, and the export labels it. Adding a survey means adding a file.
+- **Two languages.** English and Korean throughout (UI, surveys, docs). More
+  languages are a key away in each file.
+- **Two apps.** `patient` (kiosk) and `hub` (staff dashboard), Kotlin and Jetpack Compose.
+- **End-to-end encrypted transfer** (AES-GCM) with a key generated per deployment.
+- **Optional relay mesh.** Tablets out of the Hub's range pass data through
+  other tablets ([docs/MESH.md](docs/MESH.md)).
+- **Tests that need no hardware.** Scoring, roster import, export, the
+  Bluetooth protocol and multi-hop mesh scenarios all run on a laptop.
+
+Six example questionnaires (pediatric sleep and headache) are included. Two
+ship with their wording. Four are licensed, so only their structure and
+official scoring are included, with links to obtain them. See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Quick start
+
+You need [Android Studio](https://developer.android.com/studio) (or JDK 17+
+and the Android SDK) and, for the real thing, two or more Android 12+ tablets.
+
+```bash
+git clone https://github.com/pedneuro-snubh/survey-hub.git
+cd survey-hub
+
+# 1. Run the tests (no tablets needed)
+./gradlew :protocol:test :transport:test :core:testDebugUnitTest :hub:testDebugUnitTest
+
+# 2. See the survey screens in your browser
+python3 tools/preview.py      # open the printed URL
+
+# 3. Build both apps
+./gradlew :patient:assembleDebug :hub:assembleDebug
+```
+
+The first build creates `keys.properties` with a random encryption key for your
+deployment. Build the Hub and all patient tablets **from the same checkout**,
+and keep a backup of that file ([docs/SECURITY.md](docs/SECURITY.md)).
+
+Then, with tablets connected over USB:
+
+1. Install the apps: `tools/install.sh hub`, then `tools/install.sh patient`.
+2. On each patient tablet, enter the staff PIN (`0000` until you change it in
+   `config/clinic.json`) and pick the tablet's number (1, 2, 3, …).
+3. On the Hub, open ⚙ Settings and tap **Choose work folder**. The Hub uses
+   `imports/` and `exports/` inside it.
+4. Copy a roster into `imports/`. For a test run, make a synthetic one:
+   `python3 tools/make_synthetic_roster.py --out examples/`
+   ([example](examples/2025-01-06_roster.csv)).
+5. On the Hub, tap **Apply roster**. Within about a minute every tablet has the list.
+   Enter a patient ID on a tablet, fill in the surveys, and watch the Hub
+   dashboard turn green.
+
+## Make it yours
+
+| I want to… | Change | Guide |
+|---|---|---|
+| Use my own questionnaires | add `config/surveys/<CODE>.json` | [ADDING_A_SURVEY](docs/ADDING_A_SURVEY.md) |
+| Group surveys per patient type | `config/survey-sets.json` | [CONFIGURATION](docs/CONFIGURATION.md) |
+| Match my EMR's roster columns | `roster` in `config/clinic.json` | [CONFIGURATION](docs/CONFIGURATION.md) |
+| Change tablet count, PIN, languages | `config/clinic.json` | [CONFIGURATION](docs/CONFIGURATION.md) |
+| Use different tablets | | [DEVICES](docs/DEVICES.md) |
+| Cover a bigger area | `mesh` in `config/clinic.json` | [MESH](docs/MESH.md) |
+| Understand the code | | [ARCHITECTURE](docs/ARCHITECTURE.md) |
+
+Everything under `config/` is packaged into both apps at build time, so
+rebuild and reinstall after changing it.
+
+## Repository layout
+
+```
+config/       surveys, survey sets, clinic settings (shared by both apps)
+protocol/     wire messages, encryption, chunking (pure Kotlin)
+transport/    Bluetooth LE + in-memory loopback, relay mesh
+core/         survey model and scoring, roster import, export, database
+patient/      kiosk app: login, survey WebView, Bluetooth peripheral
+hub/          staff app: dashboard, roster import, export, Bluetooth central
+tools/        browser preview, synthetic roster, installer, checks
+examples/     synthetic roster (made-up patients only)
+docs/         guides (English; Korean in docs/ko/)
+```
+
+## Data protection in one paragraph
+
+Answers are stored on the tablet first, sent encrypted, and **deleted from the
+tablet once the Hub confirms receipt**. The Hub keeps them until you delete
+that day's export folder, at which point the Hub purges them too. Scores are
+computed and shown only on the Hub, never to patients. Only use synthetic data
+in issues and pull requests. Details are in [docs/SECURITY.md](docs/SECURITY.md).
+This software is not a certified medical device; you are responsible for your
+local approvals (IRB, data protection, licences for the questionnaires).
+
+## Citing
+
+If you use SurveyHub in research, please cite the paper:
+
+> *Citation will be added on publication.*
+
+## Licence
+
+Code: [MIT](LICENSE). Questionnaire wording belongs to its authors; see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

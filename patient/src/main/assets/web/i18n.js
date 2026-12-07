@@ -1,0 +1,48 @@
+// Patient-facing interface text. Survey wording lives in config/surveys/*.json;
+// this file only holds the buttons and messages around it.
+// To add a language: copy the "en" block, translate it, and add the code to
+// "languages" in config/clinic.json.
+window.SH_I18N = {
+  en: {
+    language: 'Language',
+    surveyOf: 'Survey {n} of {total}',
+    back: '← Back',
+    next: 'Next →',
+    finish: 'Finish',
+    missing: 'Please answer the highlighted questions ({n} left).',
+    over: 'Please check: {label}',
+    tooHigh: 'Maximum is {max}.',
+    tooLow: 'Minimum is {min}.',
+    hours: 'h',
+    minutes: 'min',
+    chooseUpTo: 'Choose up to {n}',
+    licensedNotice: 'The wording of this questionnaire is licensed and not included in this build. Items are shown by number only.',
+    doneTitle: 'Thank you!',
+    doneBody: 'You have finished all the surveys.',
+    doneButton: 'Done',
+    doneHint: 'Please hand the tablet back to the staff.',
+    confirmFinish: 'Submit your answers? You can still go back before you press Done.',
+    loadError: 'Could not load survey "{code}". Please tell the staff.',
+  },
+  ko: {
+    language: '언어',
+    surveyOf: '설문 {n} / {total}',
+    back: '← 이전',
+    next: '다음 →',
+    finish: '완료',
+    missing: '표시된 문항에 답해 주세요 ({n}개 남음).',
+    over: '확인해 주세요: {label}',
+    tooHigh: '최대 {max}까지 입력할 수 있습니다.',
+    tooLow: '최소 {min} 이상 입력해 주세요.',
+    hours: '시간',
+    minutes: '분',
+    chooseUpTo: '최대 {n}개까지 선택',
+    licensedNotice: '이 설문지의 문구는 저작권 보호 대상이므로 이 빌드에 포함되어 있지 않습니다. 문항 번호만 표시됩니다.',
+    doneTitle: '감사합니다!',
+    doneBody: '모든 설문을 마쳤습니다.',
+    doneButton: '완료',
+    doneHint: '태블릿을 직원에게 돌려주세요.',
+    confirmFinish: '답변을 제출할까요? 완료 버튼을 누르기 전까지는 이전으로 돌아갈 수 있습니다.',
+    loadError: '설문 "{code}"을(를) 불러오지 못했습니다. 직원에게 알려 주세요.',
+  },
+};

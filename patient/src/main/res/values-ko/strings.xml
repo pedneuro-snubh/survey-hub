@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">SurveyHub</string>
+    <string name="pick_tablet_title">이 태블릿의 번호를 선택하세요</string>
+    <string name="pick_tablet_hint">환자용 태블릿 1~%1$d 중 하나 (설치 시 1회)</string>
+    <string name="tablet_n">태블릿 %1$d</string>
+    <string name="login_title">SurveyHub</string>
+    <string name="patient_id">환자 번호</string>
+    <string name="start">시작</string>
+    <string name="patient_not_found">환자를 찾을 수 없습니다. 명단이 아직 도착하지 않았을 수 있습니다 (⚙ 관리 → 지금 동기화).</string>
+    <string name="unknown_survey_set">설문 세트 \"%1$s\"이(가) 이 앱의 설정에 없습니다.</string>
+    <string name="staff">⚙ 관리</string>
+    <string name="roster_none">명단 없음 — Hub 대기 중</string>
+    <string name="roster_summary">명단: %1$s</string>
+    <string name="roster_date_count">%1$s (%2$d명)</string>
+    <string name="tablet_status">태블릿 %1$d · %2$s</string>
+    <string name="close">닫기</string>
+    <string name="staff_title">관리</string>
+    <string name="staff_auth_title">관리자 인증</string>
+    <string name="pin">PIN</string>
+    <string name="ok">확인</string>
+    <string name="wrong_pin">PIN이 틀렸습니다</string>
+    <string name="tablet_number">태블릿 번호: %1$d</string>
+    <string name="roster_empty">명단: 없음 (미수신)</string>
+    <string name="roster_info">명단: 환자 %1$d명 · %2$s</string>
+    <string name="roster_group">%1$s — %2$d명</string>
+    <string name="sync_now">지금 동기화 (명단)</string>
+    <string name="syncing">동기화 중… (Hub 연결 대기)</string>
+    <string name="sync_ok">동기화 완료</string>
+    <string name="sync_failed">동기화 실패 — Hub 전원·블루투스·거리를 확인하세요</string>
+    <string name="unpin">화면 고정 해제</string>
+    <string name="pin_screen">화면 고정 (이 앱만 사용)</string>
+    <string name="date_unknown">날짜 없음</string>
+    <string name="notif_title">SurveyHub 환자 태블릿</string>
+    <string name="notif_text">Hub 연결 대기 중…</string>
+</resources>

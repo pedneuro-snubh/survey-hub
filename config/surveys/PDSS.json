@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "code": "PDSS",
+  "version": "8 items (Drake et al. 2003)",
+  "title": {
+    "en": "Pediatric Daytime Sleepiness Scale (PDSS)",
+    "ko": "소아 주간 졸림 척도 (PDSS)"
+  },
+  "citation": [
+    "Drake C, Nickel C, Burduvali E, Roth T, Jefferson C, Badia P. The Pediatric Daytime Sleepiness Scale (PDSS): sleep habits and school outcomes in middle-school children. Sleep. 2003;26(4):455-458. doi:10.1093/sleep/26.4.455",
+    "Korean use (no formal validation): Rhie S, Lee S, Chae KY. Sleep patterns and school performance of Korean adolescents assessed using a Korean version of the pediatric daytime sleepiness scale. Korean J Pediatr. 2011;54(1):29-35. doi:10.3345/kjp.2011.54.1.29"
+  ],
+  "license": {
+    "textIncluded": false,
+    "url": "https://doi.org/10.1093/sleep/26.4.455",
+    "note": {
+      "en": "The wording of this instrument is copyrighted by its authors (Drake et al., 2003) and is not included in this repository. This file contains only the structure and the official scoring. The items and response options are printed in the appendix of the original paper; no redistribution licence is stated, so contact the authors before use. Once you hold permission, paste the official wording into the empty \"text\" and \"label\" fields.",
+      "ko": "이 설문의 문구는 its authors (Drake et al., 2003)의 저작물이므로 이 저장소에 포함하지 않았습니다. 이 파일에는 구조와 공식 채점 방식만 들어 있습니다. 사용 허가를 받은 뒤 비어 있는 \"text\"·\"label\" 칸에 공식 문구를 붙여 넣으세요."
+    }
+  },
+  "scales": {
+    "freq5": {
+      "options": [
+        {
+          "value": "4",
+          "label": {}
+        },
+        {
+          "value": "3",
+          "label": {}
+        },
+        {
+          "value": "2",
+          "label": {}
+        },
+        {
+          "value": "1",
+          "label": {}
+        },
+        {
+          "value": "0",
+          "label": {}
+        }
+      ]
+    },
+    "often5": {
+      "options": [
+        {
+          "value": "4",
+          "label": {}
+        },
+        {
+          "value": "3",
+          "label": {}
+        },
+        {
+          "value": "2",
+          "label": {}
+        },
+        {
+          "value": "1",
+          "label": {}
+        },
+        {
+          "value": "0",
+          "label": {}
+        }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "main",
+      "items": [
+        {
+          "id": "1",
+          "type": "choice",
+          "number": "1.",
+          "text": {},
+          "scale": "freq5"
+        },
+        {
+          "id": "2",
+          "type": "choice",
+          "number": "2.",
+          "text": {},
+          "scale": "freq5"
+        },
+        {
+          "id": "3",
+          "type": "choice",
+          "number": "3.",
+          "text": {},
+          "scale": "freq5",
+          "reverse": true
+        },
+        {
+          "id": "4",
+          "type": "choice",
+          "number": "4.",
+          "text": {},
+          "scale": "freq5"
+        },
+        {
+          "id": "5",
+          "type": "choice",
+          "number": "5.",
+          "text": {},
+          "scale": "freq5"
+        },
+        {
+          "id": "6",
+          "type": "choice",
+          "number": "6.",
+          "text": {},
+          "scale": "often5"
+        },
+        {
+          "id": "7",
+          "type": "choice",
+          "number": "7.",
+          "text": {},
+          "scale": "freq5"
+        },
+        {
+          "id": "8",
+          "type": "choice",
+          "number": "8.",
+          "text": {},
+          "scale": "often5"
+        }
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "key": "total",
+      "label": {
+        "en": "Total (0-32)",
+        "ko": "총점 (0-32)"
+      },
+      "method": "sum"
+    }
+  ]
+}

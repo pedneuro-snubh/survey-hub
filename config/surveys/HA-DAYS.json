@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "code": "HA-DAYS",
+  "version": "1.0",
+  "title": {
+    "en": "Headache Days (Basic)",
+    "ko": "두통 일수 (기본)"
+  },
+  "instructions": {
+    "en": "For each question about headaches in the past 30 days, enter the number of days (enter 0 if none).",
+    "ko": "※ 지난 30일 동안의 두통에 대해 해당되는 숫자를 기입해 주세요. (없으면 0)"
+  },
+  "citation": [
+    "Developed at the Pediatric Neurology clinic of the study site. The Korean wording is the original; the English wording is a translation by the SurveyHub authors and has not been validated."
+  ],
+  "license": {
+    "textIncluded": true,
+    "note": {
+      "en": "Released with this repository under the MIT licence.",
+      "ko": "이 저장소와 함께 MIT 라이선스로 공개합니다."
+    }
+  },
+  "sections": [
+    {
+      "id": "main",
+      "title": {
+        "en": "Past 30 days",
+        "ko": "지난 30일"
+      },
+      "items": [
+        {
+          "id": "1",
+          "type": "number",
+          "number": "1.",
+          "min": 0,
+          "max": 30,
+          "unit": {
+            "en": "days",
+            "ko": "일"
+          },
+          "export": "MHD",
+          "text": {
+            "en": "Monthly headache days (MHD): In the past 30 days, on how many days in total did you have a headache?",
+            "ko": "월간 두통 일수(MHD): 지난 30일 동안 두통이 있었던 날은 총 며칠이었나요?"
+          }
+        },
+        {
+          "id": "2",
+          "type": "number",
+          "number": "2.",
+          "min": 0,
+          "max": 30,
+          "unit": {
+            "en": "days",
+            "ko": "일"
+          },
+          "export": "MMD",
+          "text": {
+            "en": "Monthly migraine days (MMD): In the past 30 days, on how many days did you take medicine that you use when you are in pain?",
+            "ko": "월간 편두통 일수(MMD): 지난 30일 동안 아플 때 복용하는 약을 먹은 날은 며칠이었나요?"
+          }
+        },
+        {
+          "id": "3",
+          "type": "number",
+          "number": "3.",
+          "min": 0,
+          "max": 30,
+          "unit": {
+            "en": "days",
+            "ko": "일"
+          },
+          "export": "CCD",
+          "text": {
+            "en": "Crystal clear days (CCD): In the past 30 days, on how many days were you 'completely clear', with no headache and no migraine-related symptoms at all?",
+            "ko": "크리스탈 클리어 데이즈(CCD): 지난 30일 동안 두통도 없고 편두통 관련 증상도 전혀 없이 '완전히 맑았던 날'은 며칠이었나요?"
+          }
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "mhd_ccd",
+      "label": {
+        "en": "Items 1 and 3 together cannot exceed 30 days (a clear day has no headache)",
+        "ko": "1번과 3번의 합은 30일을 넘을 수 없습니다 (맑은 날에는 두통이 없으므로)"
+      },
+      "items": [
+        "1",
+        "3"
+      ],
+      "maxSum": 30
+    }
+  ],
+  "scores": [
+    {
+      "key": "MHD",
+      "label": {
+        "en": "Monthly headache days",
+        "ko": "월간 두통 일수"
+      },
+      "method": "value",
+      "items": [
+        "1"
+      ],
+      "export": "HA-DAYS_MHD"
+    },
+    {
+      "key": "MMD",
+      "label": {
+        "en": "Monthly migraine days (medication days)",
+        "ko": "월간 편두통 일수 (복약일)"
+      },
+      "method": "value",
+      "items": [
+        "2"
+      ],
+      "export": "HA-DAYS_MMD"
+    },
+    {
+      "key": "CCD",
+      "label": {
+        "en": "Crystal clear days",
+        "ko": "크리스탈 클리어 데이즈"
+      },
+      "method": "value",
+      "items": [
+        "3"
+      ],
+      "export": "HA-DAYS_CCD"
+    }
+  ]
+}

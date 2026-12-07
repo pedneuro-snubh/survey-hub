@@ -1,0 +1,24 @@
+{
+  "sets": [
+    {
+      "id": "child-6plus",
+      "label": { "en": "Age 6 and over", "ko": "6세 이상" },
+      "surveys": ["PDSS", "SDQ", "CSHQ"]
+    },
+    {
+      "id": "child-under6",
+      "label": { "en": "Under age 6", "ko": "6세 미만" },
+      "surveys": ["CSHQ", "BISQ-R"]
+    },
+    {
+      "id": "child-6plus-headache",
+      "label": { "en": "Age 6 and over, headache", "ko": "6세 이상 + 두통" },
+      "surveys": ["PED-MIDAS", "HA-DAYS", "PDSS", "SDQ", "CSHQ"]
+    },
+    {
+      "id": "child-under6-headache",
+      "label": { "en": "Under age 6, headache", "ko": "6세 미만 + 두통" },
+      "surveys": ["PED-MIDAS", "HA-DAYS", "CSHQ", "BISQ-R"]
+    }
+  ]
+}

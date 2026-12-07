@@ -1,0 +1,649 @@
+{
+  "schema": 1,
+  "code": "CSHQ",
+  "version": "45-item parent form (Owens et al. 2000)",
+  "title": {
+    "en": "Children's Sleep Habits Questionnaire (CSHQ)",
+    "ko": "아동 수면 습관 설문지 (CSHQ)"
+  },
+  "citation": [
+    "Owens JA, Spirito A, McGuinn M. The Children's Sleep Habits Questionnaire (CSHQ): psychometric properties of a survey instrument for school-aged children. Sleep. 2000;23(8):1043-1051. doi:10.1093/sleep/23.8.1d",
+    "Korean version (K-CSHQ): 이경숙, 박진아. 한국판 아동 수면습관척도(K-CSHQ)의 신뢰도 및 타당도 연구. 재활심리연구. 2016;23(1):173-185."
+  ],
+  "license": {
+    "textIncluded": false,
+    "url": "https://doi.org/10.1093/sleep/23.8.1d",
+    "note": {
+      "en": "The wording of this instrument is copyrighted by Judith A. Owens (© 2000) and is not included in this repository. This file contains only the structure and the official scoring. Contact the developer (Dr. Judith Owens) for the form and permission; for the Korean K-CSHQ, contact its authors. Once you hold permission, paste the official wording into the empty \"text\" and \"label\" fields.",
+      "ko": "이 설문의 문구는 Judith A. Owens (© 2000)의 저작물이므로 이 저장소에 포함하지 않았습니다. 이 파일에는 구조와 공식 채점 방식만 들어 있습니다. 사용 허가를 받은 뒤 비어 있는 \"text\"·\"label\" 칸에 공식 문구를 붙여 넣으세요."
+    }
+  },
+  "scales": {
+    "freq3": {
+      "options": [
+        {
+          "value": "3",
+          "label": {}
+        },
+        {
+          "value": "2",
+          "label": {}
+        },
+        {
+          "value": "1",
+          "label": {}
+        }
+      ]
+    },
+    "sleepy3": {
+      "options": [
+        {
+          "value": "1",
+          "label": {}
+        },
+        {
+          "value": "2",
+          "label": {}
+        },
+        {
+          "value": "3",
+          "label": {}
+        }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "bedtime",
+      "title": {
+        "en": "Bedtime",
+        "ko": "잠자리"
+      },
+      "items": [
+        {
+          "id": "bedtime",
+          "type": "time",
+          "text": {},
+          "export": "CSHQ_bedtime"
+        },
+        {
+          "id": "1",
+          "type": "choice",
+          "number": "1.",
+          "text": {},
+          "scale": "freq3",
+          "reverse": true
+        },
+        {
+          "id": "2",
+          "type": "choice",
+          "number": "2.",
+          "text": {},
+          "scale": "freq3",
+          "reverse": true
+        },
+        {
+          "id": "3",
+          "type": "choice",
+          "number": "3.",
+          "text": {},
+          "scale": "freq3",
+          "reverse": true
+        },
+        {
+          "id": "4",
+          "type": "choice",
+          "number": "4.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "5",
+          "type": "choice",
+          "number": "5.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "6",
+          "type": "choice",
+          "number": "6.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "7",
+          "type": "choice",
+          "number": "7.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "8",
+          "type": "choice",
+          "number": "8.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "9",
+          "type": "choice",
+          "number": "9.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "10",
+          "type": "choice",
+          "number": "10.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "11",
+          "type": "choice",
+          "number": "11.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "12",
+          "type": "choice",
+          "number": "12.",
+          "text": {},
+          "scale": "freq3"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "title": {
+        "en": "Sleep behavior",
+        "ko": "수면 중 행동"
+      },
+      "items": [
+        {
+          "id": "duration",
+          "type": "duration",
+          "text": {},
+          "export": "CSHQ_duration"
+        },
+        {
+          "id": "13",
+          "type": "choice",
+          "number": "13.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "14",
+          "type": "choice",
+          "number": "14.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "15",
+          "type": "choice",
+          "number": "15.",
+          "text": {},
+          "scale": "freq3",
+          "reverse": true
+        },
+        {
+          "id": "16",
+          "type": "choice",
+          "number": "16.",
+          "text": {},
+          "scale": "freq3",
+          "reverse": true
+        },
+        {
+          "id": "17",
+          "type": "choice",
+          "number": "17.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "18",
+          "type": "choice",
+          "number": "18.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "19",
+          "type": "choice",
+          "number": "19.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "20",
+          "type": "choice",
+          "number": "20.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "21",
+          "type": "choice",
+          "number": "21.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "22",
+          "type": "choice",
+          "number": "22.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "22_where",
+          "type": "text",
+          "text": {},
+          "required": false,
+          "export": "CSHQ_22_where"
+        },
+        {
+          "id": "23",
+          "type": "choice",
+          "number": "23.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "24",
+          "type": "choice",
+          "number": "24.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "25",
+          "type": "choice",
+          "number": "25.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "26",
+          "type": "choice",
+          "number": "26.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "27",
+          "type": "choice",
+          "number": "27.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "28",
+          "type": "choice",
+          "number": "28.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "29",
+          "type": "choice",
+          "number": "29.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "30",
+          "type": "choice",
+          "number": "30.",
+          "text": {},
+          "scale": "freq3"
+        }
+      ]
+    },
+    {
+      "id": "waking",
+      "title": {
+        "en": "Waking during the night",
+        "ko": "밤중 깨기"
+      },
+      "items": [
+        {
+          "id": "31",
+          "type": "choice",
+          "number": "31.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "32",
+          "type": "choice",
+          "number": "32.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "33",
+          "type": "choice",
+          "number": "33.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "34",
+          "type": "number",
+          "number": "34.",
+          "text": {},
+          "min": 0,
+          "max": 600,
+          "unit": {
+            "en": "minutes",
+            "ko": "분"
+          },
+          "noneOption": {
+            "value": "none",
+            "label": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "title": {
+        "en": "Morning waking",
+        "ko": "아침 기상"
+      },
+      "items": [
+        {
+          "id": "waketime",
+          "type": "time",
+          "text": {},
+          "export": "CSHQ_waketime"
+        },
+        {
+          "id": "35",
+          "type": "choice",
+          "number": "35.",
+          "text": {},
+          "scale": "freq3",
+          "reverse": true
+        },
+        {
+          "id": "36",
+          "type": "choice",
+          "number": "36.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "37",
+          "type": "choice",
+          "number": "37.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "38",
+          "type": "choice",
+          "number": "38.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "39",
+          "type": "choice",
+          "number": "39.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "40",
+          "type": "choice",
+          "number": "40.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "41",
+          "type": "choice",
+          "number": "41.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "42",
+          "type": "choice",
+          "number": "42.",
+          "text": {},
+          "scale": "freq3"
+        }
+      ]
+    },
+    {
+      "id": "daytime",
+      "title": {
+        "en": "Daytime sleepiness",
+        "ko": "낮 졸림"
+      },
+      "items": [
+        {
+          "id": "43",
+          "type": "choice",
+          "number": "43.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "44",
+          "type": "choice",
+          "number": "44.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "id": "45",
+          "type": "choice",
+          "number": "45.",
+          "text": {},
+          "scale": "freq3"
+        },
+        {
+          "type": "note",
+          "text": {}
+        },
+        {
+          "id": "46_1",
+          "type": "choice",
+          "number": "46.1",
+          "text": {},
+          "scale": "sleepy3"
+        },
+        {
+          "id": "46_2",
+          "type": "choice",
+          "number": "46.2",
+          "text": {},
+          "scale": "sleepy3"
+        },
+        {
+          "id": "46_3",
+          "type": "choice",
+          "number": "46.3",
+          "text": {},
+          "scale": "sleepy3"
+        },
+        {
+          "id": "46_4",
+          "type": "choice",
+          "number": "46.4",
+          "text": {},
+          "scale": "sleepy3"
+        }
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "key": "bedtime_resistance",
+      "label": {
+        "en": "Bedtime resistance",
+        "ko": "취침 저항"
+      },
+      "method": "sum",
+      "items": [
+        "1",
+        "3",
+        "4",
+        "7",
+        "10",
+        "12"
+      ]
+    },
+    {
+      "key": "sleep_onset_delay",
+      "label": {
+        "en": "Sleep onset delay",
+        "ko": "수면 개시 지연"
+      },
+      "method": "sum",
+      "items": [
+        "2"
+      ]
+    },
+    {
+      "key": "sleep_duration",
+      "label": {
+        "en": "Sleep duration",
+        "ko": "수면 시간"
+      },
+      "method": "sum",
+      "items": [
+        "13",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "key": "sleep_anxiety",
+      "label": {
+        "en": "Sleep anxiety",
+        "ko": "수면 불안"
+      },
+      "method": "sum",
+      "items": [
+        "7",
+        "11",
+        "12",
+        "27"
+      ]
+    },
+    {
+      "key": "night_wakings",
+      "label": {
+        "en": "Night wakings",
+        "ko": "밤중 깸"
+      },
+      "method": "sum",
+      "items": [
+        "21",
+        "31",
+        "32"
+      ]
+    },
+    {
+      "key": "parasomnias",
+      "label": {
+        "en": "Parasomnias",
+        "ko": "사건수면"
+      },
+      "method": "sum",
+      "items": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "23",
+        "29",
+        "30"
+      ]
+    },
+    {
+      "key": "sleep_disordered_breathing",
+      "label": {
+        "en": "Sleep-disordered breathing",
+        "ko": "수면 호흡 장애"
+      },
+      "method": "sum",
+      "items": [
+        "24",
+        "25",
+        "26"
+      ]
+    },
+    {
+      "key": "daytime_sleepiness",
+      "label": {
+        "en": "Daytime sleepiness",
+        "ko": "주간 졸림"
+      },
+      "method": "sum",
+      "items": [
+        "35",
+        "37",
+        "38",
+        "39",
+        "40",
+        "45",
+        "46_2",
+        "46_3"
+      ]
+    },
+    {
+      "key": "total",
+      "label": {
+        "en": "Total sleep disturbance (33 items)",
+        "ko": "총 수면 문제 점수 (33문항)"
+      },
+      "method": "sum",
+      "items": [
+        "1",
+        "3",
+        "4",
+        "7",
+        "10",
+        "12",
+        "2",
+        "13",
+        "15",
+        "16",
+        "11",
+        "27",
+        "21",
+        "31",
+        "32",
+        "17",
+        "18",
+        "19",
+        "20",
+        "23",
+        "29",
+        "30",
+        "24",
+        "25",
+        "26",
+        "35",
+        "37",
+        "38",
+        "39",
+        "40",
+        "45",
+        "46_2",
+        "46_3"
+      ]
+    }
+  ]
+}

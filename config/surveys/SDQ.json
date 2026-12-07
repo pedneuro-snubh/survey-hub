@@ -1,0 +1,333 @@
+{
+  "schema": 1,
+  "code": "SDQ",
+  "version": "25 items, parent report",
+  "title": {
+    "en": "Strengths and Difficulties Questionnaire (SDQ)",
+    "ko": "강점·난점 설문지 (SDQ)"
+  },
+  "citation": [
+    "Goodman R. The Strengths and Difficulties Questionnaire: a research note. J Child Psychol Psychiatry. 1997;38(5):581-586. doi:10.1111/j.1469-7610.1997.tb01545.x",
+    "Korean version: Ahn JS, Jun SK, Han JK, Noh KS, Goodman R. Development of a Korean version of the Strengths and Difficulties Questionnaire. J Korean Neuropsychiatr Assoc. 2003;42(1):141-147."
+  ],
+  "license": {
+    "textIncluded": false,
+    "url": "https://www.sdqinfo.org",
+    "note": {
+      "en": "The wording of this instrument is copyrighted by Robert Goodman / Youthinmind and is not included in this repository. This file contains only the structure and the official scoring. Electronic versions require prior authorization from Youthinmind (support@youthinmind.com); the wording may not be modified. Once you hold permission, paste the official wording into the empty \"text\" and \"label\" fields.",
+      "ko": "이 설문의 문구는 Robert Goodman / Youthinmind의 저작물이므로 이 저장소에 포함하지 않았습니다. 이 파일에는 구조와 공식 채점 방식만 들어 있습니다. 사용 허가를 받은 뒤 비어 있는 \"text\"·\"label\" 칸에 공식 문구를 붙여 넣으세요."
+    }
+  },
+  "scales": {
+    "sdq3": {
+      "options": [
+        {
+          "value": "0",
+          "label": {}
+        },
+        {
+          "value": "1",
+          "label": {}
+        },
+        {
+          "value": "2",
+          "label": {}
+        }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "main",
+      "items": [
+        {
+          "id": "1",
+          "type": "choice",
+          "number": "1.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "2",
+          "type": "choice",
+          "number": "2.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "3",
+          "type": "choice",
+          "number": "3.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "4",
+          "type": "choice",
+          "number": "4.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "5",
+          "type": "choice",
+          "number": "5.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "6",
+          "type": "choice",
+          "number": "6.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "7",
+          "type": "choice",
+          "number": "7.",
+          "text": {},
+          "scale": "sdq3",
+          "reverse": true
+        },
+        {
+          "id": "8",
+          "type": "choice",
+          "number": "8.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "9",
+          "type": "choice",
+          "number": "9.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "10",
+          "type": "choice",
+          "number": "10.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "11",
+          "type": "choice",
+          "number": "11.",
+          "text": {},
+          "scale": "sdq3",
+          "reverse": true
+        },
+        {
+          "id": "12",
+          "type": "choice",
+          "number": "12.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "13",
+          "type": "choice",
+          "number": "13.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "14",
+          "type": "choice",
+          "number": "14.",
+          "text": {},
+          "scale": "sdq3",
+          "reverse": true
+        },
+        {
+          "id": "15",
+          "type": "choice",
+          "number": "15.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "16",
+          "type": "choice",
+          "number": "16.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "17",
+          "type": "choice",
+          "number": "17.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "18",
+          "type": "choice",
+          "number": "18.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "19",
+          "type": "choice",
+          "number": "19.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "20",
+          "type": "choice",
+          "number": "20.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "21",
+          "type": "choice",
+          "number": "21.",
+          "text": {},
+          "scale": "sdq3",
+          "reverse": true
+        },
+        {
+          "id": "22",
+          "type": "choice",
+          "number": "22.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "23",
+          "type": "choice",
+          "number": "23.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "24",
+          "type": "choice",
+          "number": "24.",
+          "text": {},
+          "scale": "sdq3"
+        },
+        {
+          "id": "25",
+          "type": "choice",
+          "number": "25.",
+          "text": {},
+          "scale": "sdq3",
+          "reverse": true
+        }
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "key": "emotional",
+      "label": {
+        "en": "Emotional symptoms",
+        "ko": "정서 증상"
+      },
+      "method": "sum",
+      "items": [
+        "3",
+        "8",
+        "13",
+        "16",
+        "24"
+      ]
+    },
+    {
+      "key": "conduct",
+      "label": {
+        "en": "Conduct problems",
+        "ko": "품행 문제"
+      },
+      "method": "sum",
+      "items": [
+        "5",
+        "7",
+        "12",
+        "18",
+        "22"
+      ]
+    },
+    {
+      "key": "hyperactivity",
+      "label": {
+        "en": "Hyperactivity/inattention",
+        "ko": "과잉행동/부주의"
+      },
+      "method": "sum",
+      "items": [
+        "2",
+        "10",
+        "15",
+        "21",
+        "25"
+      ]
+    },
+    {
+      "key": "peer",
+      "label": {
+        "en": "Peer relationship problems",
+        "ko": "또래 관계 문제"
+      },
+      "method": "sum",
+      "items": [
+        "6",
+        "11",
+        "14",
+        "19",
+        "23"
+      ]
+    },
+    {
+      "key": "prosocial",
+      "label": {
+        "en": "Prosocial behaviour",
+        "ko": "친사회적 행동"
+      },
+      "method": "sum",
+      "items": [
+        "1",
+        "4",
+        "9",
+        "17",
+        "20"
+      ]
+    },
+    {
+      "key": "total_difficulties",
+      "label": {
+        "en": "Total difficulties (0-40)",
+        "ko": "총 난점 (0-40)"
+      },
+      "method": "sum",
+      "items": [
+        "3",
+        "8",
+        "13",
+        "16",
+        "24",
+        "5",
+        "7",
+        "12",
+        "18",
+        "22",
+        "2",
+        "10",
+        "15",
+        "21",
+        "25",
+        "6",
+        "11",
+        "14",
+        "19",
+        "23"
+      ]
+    }
+  ]
+}

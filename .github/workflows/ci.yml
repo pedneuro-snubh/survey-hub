@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      # The first build generates a throwaway keys.properties (never committed).
+      - name: Unit tests (scoring, roster, export, protocol, mesh simulation)
+        run: ./gradlew --no-daemon :protocol:test :transport:test :core:testDebugUnitTest :hub:testDebugUnitTest
+      - name: Build both apps and compile on-device tests
+        run: ./gradlew --no-daemon :hub:assembleDebug :patient:assembleDebug :core:compileDebugAndroidTestKotlin :hub:compileDebugAndroidTestKotlin :patient:compileDebugAndroidTestKotlin
+      - name: Validate survey files
+        run: python3 tools/check_surveys.py
