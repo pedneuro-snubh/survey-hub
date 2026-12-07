@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<rect width="1600" height="900" fill="#ffffff"/>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#212529"/></marker><marker id="s212529" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#212529"/></marker><marker id="a1864ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1864ab"/></marker><marker id="s1864ab" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1864ab"/></marker><marker id="ad9480f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9480f"/></marker><marker id="sd9480f" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#d9480f"/></marker><marker id="aced4da" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ced4da"/></marker><marker id="sced4da" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#ced4da"/></marker></defs>
+<circle cx="470" cy="455" r="370" fill="#f8fbff" stroke="#1864ab" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="470" y="733.0" font-size="17" font-weight="400" fill="#1864ab" text-anchor="middle" >Bluetooth LE range of the Hub (~10–30 m indoors)</text>
+<text x="40" y="52.0" font-size="30" font-weight="700" fill="#212529" text-anchor="start" >a  Hub-and-spoke (default)</text>
+<rect x="365.0" y="395.0" width="210" height="120" rx="16" fill="#e7f0fb" stroke="#1864ab" stroke-width="3"/>
+<text x="470" y="447.0" font-size="28" font-weight="700" fill="#1864ab" text-anchor="middle" >Hub</text>
+<text x="470" y="477.0" font-size="16" font-weight="400" fill="#212529" text-anchor="middle" >BLE central</text>
+<text x="470" y="499.0" font-size="14" font-weight="400" fill="#6c757d" text-anchor="middle" >staff tablet · id 0</text>
+<line x1="336.5" y1="327.9" x2="398.8" y2="391.9" stroke="#1864ab" stroke-width="3" marker-end="url(#a1864ab)"/>
+<line x1="408.8" y1="382.1" x2="346.5" y2="318.1" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<rect x="210.0" y="215.0" width="150" height="100" rx="14" fill="#fff" stroke="#212529" stroke-width="2.5"/>
+<rect x="219.0" y="224.0" width="132" height="82" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<text x="285" y="263.0" font-size="21" font-weight="600" fill="#212529" text-anchor="middle" >Patient 1</text>
+<text x="285" y="287.0" font-size="15" font-weight="400" fill="#6c757d" text-anchor="middle" >BLE peripheral</text>
+<line x1="593.5" y1="318.1" x2="531.2" y2="382.1" stroke="#1864ab" stroke-width="3" marker-end="url(#a1864ab)"/>
+<line x1="541.2" y1="391.9" x2="603.5" y2="327.9" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<rect x="580.0" y="215.0" width="150" height="100" rx="14" fill="#fff" stroke="#212529" stroke-width="2.5"/>
+<rect x="589.0" y="224.0" width="132" height="82" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<text x="655" y="263.0" font-size="21" font-weight="600" fill="#212529" text-anchor="middle" >Patient 2</text>
+<text x="655" y="287.0" font-size="15" font-weight="400" fill="#6c757d" text-anchor="middle" >BLE peripheral</text>
+<line x1="603.5" y1="582.1" x2="541.2" y2="518.1" stroke="#1864ab" stroke-width="3" marker-end="url(#a1864ab)"/>
+<line x1="531.2" y1="527.9" x2="593.5" y2="591.9" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<rect x="580.0" y="595.0" width="150" height="100" rx="14" fill="#fff" stroke="#212529" stroke-width="2.5"/>
+<rect x="589.0" y="604.0" width="132" height="82" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<text x="655" y="643.0" font-size="21" font-weight="600" fill="#212529" text-anchor="middle" >Patient 3</text>
+<text x="655" y="667.0" font-size="15" font-weight="400" fill="#6c757d" text-anchor="middle" >BLE peripheral</text>
+<line x1="346.5" y1="591.9" x2="408.8" y2="527.9" stroke="#1864ab" stroke-width="3" marker-end="url(#a1864ab)"/>
+<line x1="398.8" y1="518.1" x2="336.5" y2="582.1" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<rect x="210.0" y="595.0" width="150" height="100" rx="14" fill="#fff" stroke="#212529" stroke-width="2.5"/>
+<rect x="219.0" y="604.0" width="132" height="82" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<text x="285" y="643.0" font-size="21" font-weight="600" fill="#212529" text-anchor="middle" >Patient 4</text>
+<text x="285" y="667.0" font-size="15" font-weight="400" fill="#6c757d" text-anchor="middle" >BLE peripheral</text>
+<line x1="587.0" y1="455.0" x2="878.0" y2="455.0" stroke="#ced4da" stroke-width="3" stroke-dasharray="4 8"/>
+<g stroke="#c92a2a" stroke-width="4"><line x1="850" y1="441" x2="878" y2="469"/><line x1="850" y1="469" x2="878" y2="441"/></g>
+<rect x="890.0" y="405.0" width="150" height="100" rx="14" fill="#fff" stroke="#ced4da" stroke-width="2.5" stroke-dasharray="8 6"/>
+<rect x="899.0" y="414.0" width="132" height="82" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<text x="965" y="453.0" font-size="21" font-weight="600" fill="#6c757d" text-anchor="middle" >Patient 5</text>
+<text x="965" y="477.0" font-size="15" font-weight="400" fill="#6c757d" text-anchor="middle" >out of range</text>
+<line x1="70.0" y1="868.0" x2="130.0" y2="868.0" stroke="#1864ab" stroke-width="3" marker-end="url(#a1864ab)"/>
+<text x="145" y="874.0" font-size="17" font-weight="400" fill="#212529" text-anchor="start" >sealed surveys → Hub</text>
+<line x1="390.0" y1="868.0" x2="450.0" y2="868.0" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<text x="465" y="874.0" font-size="17" font-weight="400" fill="#212529" text-anchor="start" >roster + ACK → tablet</text>
+<rect x="1045" y="60" width="545" height="800" rx="18" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="1075" y="110.0" font-size="24" font-weight="700" fill="#212529" text-anchor="start" >One Hub session per tablet</text>
+<text x="1075" y="140.0" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >AES-256-GCM, chunked to the BLE MTU</text>
+<circle cx="1093" cy="203" r="18" fill="#212529"/>
+<text x="1093" y="210.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="1125" y="210.0" font-size="21" font-weight="600" fill="#212529" text-anchor="start" >Beacon</text>
+<text x="1125" y="237.0" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >tablet advertises 5 bytes: id, flags</text>
+<text x="1125" y="259.1" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >(pending, roster stale), roster version</text>
+<circle cx="1093" cy="327" r="18" fill="#212529"/>
+<text x="1093" y="334.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="1125" y="334.0" font-size="21" font-weight="600" fill="#212529" text-anchor="start" >Connect</text>
+<text x="1125" y="361.0" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >Hub scans; connects only when the</text>
+<text x="1125" y="383.1" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >beacon signals work (one at a time)</text>
+<circle cx="1093" cy="451" r="18" fill="#d9480f"/>
+<text x="1093" y="458.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="1125" y="458.0" font-size="21" font-weight="600" fill="#212529" text-anchor="start" >ROSTER write</text>
+<text x="1125" y="485.0" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >Hub → tablet: sealed patient list,</text>
+<text x="1125" y="507.1" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >when the tablet's version differs</text>
+<circle cx="1093" cy="575" r="18" fill="#1864ab"/>
+<text x="1093" y="582.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" >4</text>
+<text x="1125" y="582.0" font-size="21" font-weight="600" fill="#212529" text-anchor="start" >SUBMISSION read</text>
+<text x="1125" y="609.0" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >tablet → Hub: sealed bundle of all</text>
+<text x="1125" y="631.1" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >unacknowledged surveys</text>
+<circle cx="1093" cy="699" r="18" fill="#d9480f"/>
+<text x="1093" y="706.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" >5</text>
+<text x="1125" y="706.0" font-size="21" font-weight="600" fill="#212529" text-anchor="start" >ACK write</text>
+<text x="1125" y="733.0" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >Hub stores each survey once (txn id);</text>
+<text x="1125" y="755.1" font-size="17" font-weight="400" fill="#6c757d" text-anchor="start" >tablet deletes acknowledged answers</text>
+<text x="1075" y="792.0" font-size="17" font-weight="400" fill="#212529" text-anchor="start" >Answers are stored on the tablet first;</text>
+<text x="1075" y="814.1" font-size="17" font-weight="400" fill="#212529" text-anchor="start" >no Wi-Fi, internet or server is used.</text>
+</svg>

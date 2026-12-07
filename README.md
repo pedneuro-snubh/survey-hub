@@ -10,8 +10,8 @@ Bluetooth Low Energy, scored there, and exported as a spreadsheet. The system
 uses no Wi-Fi, no internet and no server, so patient data never leaves the
 room's tablets and the export folder you choose.
 
-This repository is the reference implementation that accompanies our paper
-(citation below). It is meant as a **starting point you adapt**, not a
+This repository is the reference implementation that accompanies our paper.
+It is meant as a **starting point you adapt**, not a
 finished product: any department, any questionnaires, any Android tablets.
 
 ```
@@ -40,6 +40,44 @@ Six example questionnaires (pediatric sleep and headache) are included. Two
 ship with their wording. Four are licensed, so only their structure and
 official scoring are included, with links to obtain them. See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## How it works
+
+**Pipeline.** One JSON file per questionnaire drives every step:
+
+1. **Roster in.** Staff drop the day's patient list (`.csv`/`.xlsx`) into the
+   Hub's `imports/` folder and tap *Apply roster*.
+2. **Roster out.** The Hub sends the encrypted list to every patient tablet
+   over Bluetooth LE.
+3. **Survey.** A patient enters their ID. The tablet shows that patient's
+   surveys, rendered from `config/surveys/*.json`, in their language.
+4. **Store first.** Each finished survey is saved on the tablet *before* any
+   radio activity, under a unique transaction id.
+5. **Collect.** The Hub drains the tablet, stores each survey once, and sends
+   an acknowledgement. The tablet then deletes its copy.
+6. **Score and export.** The Hub scores each survey with the instrument's
+   official rules, shows per-patient status on a dashboard, and writes one
+   workbook per day: raw answers, scores and a codebook.
+
+**Bluetooth.** Every patient tablet advertises a 5-byte beacon (id, flags,
+roster version, and two route fields used by the mesh). The Hub connects only
+when a beacon signals work, one tablet at a time. Everything sent is
+encrypted and authenticated with AES-256-GCM, using a key generated for your
+deployment, and is cut into frames that fit the Bluetooth packet size.
+
+![Hub-and-spoke: the Hub connects to each patient tablet in range; one session pushes the roster, reads the sealed surveys and writes an acknowledgement](docs/images/fig_ble_hub_spoke.png)
+
+**Relay mesh (optional).** When some tablets are out of the Hub's range,
+turn on the mesh. Tablets then pass sealed surveys toward the Hub through
+other tablets, and acknowledgements and the roster travel outward. Relays
+forward the original encrypted blob unchanged and only keep copies. The
+patient's tablet deletes its answers only after the Hub's acknowledgement
+comes back, so a relay that switches off loses nothing. Details:
+[docs/MESH.md](docs/MESH.md).
+
+![Relay mesh: tablets out of the Hub's range route through neighbours by hop count; surveys flow inward as sealed blobs, acknowledgements and roster flow outward](docs/images/fig_ble_mesh_relay.png)
+
+More: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Quick start
 
@@ -116,12 +154,6 @@ computed and shown only on the Hub, never to patients. Only use synthetic data
 in issues and pull requests. Details are in [docs/SECURITY.md](docs/SECURITY.md).
 This software is not a certified medical device; you are responsible for your
 local approvals (IRB, data protection, licences for the questionnaires).
-
-## Citing
-
-If you use SurveyHub in research, please cite the paper:
-
-> *Citation will be added on publication.*
 
 ## Licence
 

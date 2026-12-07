@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Noto Sans', 'Helvetica Neue', Arial, sans-serif">
+<rect width="1600" height="900" fill="#ffffff"/>
+<defs><marker id="a212529" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#212529"/></marker><marker id="s212529" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#212529"/></marker><marker id="a1864ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1864ab"/></marker><marker id="s1864ab" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1864ab"/></marker><marker id="ad9480f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d9480f"/></marker><marker id="sd9480f" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#d9480f"/></marker></defs>
+<text x="40" y="52.0" font-size="30" font-weight="700" fill="#212529" text-anchor="start" >b  Relay mesh (optional)</text>
+<clipPath id="area"><rect x="0" y="85" width="1600" height="570"/></clipPath>
+<circle cx="165" cy="380" r="440" fill="#f8fbff" stroke="#1864ab" stroke-width="2" stroke-dasharray="10 8" clip-path="url(#area)"/>
+<text x="175" y="630.0" font-size="17" font-weight="400" fill="#1864ab" text-anchor="start" >Hub range</text>
+<line x1="387.0" y1="388.0" x2="278.0" y2="388.0" stroke="#1864ab" stroke-width="3.5" marker-end="url(#a1864ab)"/>
+<line x1="278.0" y1="372.0" x2="387.0" y2="372.0" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<line x1="720.1" y1="282.6" x2="556.1" y2="352.2" stroke="#1864ab" stroke-width="3.5" marker-end="url(#a1864ab)"/>
+<line x1="549.9" y1="337.4" x2="713.9" y2="267.8" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<line x1="1037.0" y1="248.0" x2="883.0" y2="248.0" stroke="#1864ab" stroke-width="3.5" marker-end="url(#a1864ab)"/>
+<line x1="883.0" y1="232.0" x2="1037.0" y2="232.0" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<line x1="713.5" y1="507.0" x2="549.5" y2="427.4" stroke="#1864ab" stroke-width="3.5" marker-end="url(#a1864ab)"/>
+<line x1="556.5" y1="413.0" x2="720.5" y2="492.6" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<line x1="1037.0" y1="548.0" x2="883.0" y2="548.0" stroke="#1864ab" stroke-width="3.5" marker-end="url(#a1864ab)"/>
+<line x1="883.0" y1="532.0" x2="1037.0" y2="532.0" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<rect x="60.0" y="320.0" width="210" height="120" rx="16" fill="#e7f0fb" stroke="#1864ab" stroke-width="3"/>
+<text x="165" y="372.0" font-size="28" font-weight="700" fill="#1864ab" text-anchor="middle" >Hub</text>
+<text x="165" y="402.0" font-size="16" font-weight="400" fill="#212529" text-anchor="middle" >hops 0</text>
+<text x="165" y="424.0" font-size="14" font-weight="400" fill="#6c757d" text-anchor="middle" >staff tablet · id 0</text>
+<rect x="395.0" y="330.0" width="150" height="100" rx="14" fill="#fff" stroke="#212529" stroke-width="2.5"/>
+<rect x="404.0" y="339.0" width="132" height="82" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<text x="470" y="378.0" font-size="21" font-weight="600" fill="#212529" text-anchor="middle" >Patient 1</text>
+<text x="470" y="402.0" font-size="15" font-weight="400" fill="#6c757d" text-anchor="middle" >hops 1 · via Hub</text>
+<rect x="725.0" y="190.0" width="150" height="100" rx="14" fill="#fff" stroke="#212529" stroke-width="2.5"/>
+<rect x="734.0" y="199.0" width="132" height="82" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<text x="800" y="238.0" font-size="21" font-weight="600" fill="#212529" text-anchor="middle" >Patient 2</text>
+<text x="800" y="262.0" font-size="15" font-weight="400" fill="#6c757d" text-anchor="middle" >hops 2 · via 1</text>
+<rect x="1045.0" y="190.0" width="150" height="100" rx="14" fill="#fff" stroke="#212529" stroke-width="2.5"/>
+<rect x="1054.0" y="199.0" width="132" height="82" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<text x="1120" y="238.0" font-size="21" font-weight="600" fill="#212529" text-anchor="middle" >Patient 3</text>
+<text x="1120" y="262.0" font-size="15" font-weight="400" fill="#6c757d" text-anchor="middle" >hops 3 · via 2</text>
+<rect x="725.0" y="490.0" width="150" height="100" rx="14" fill="#fff" stroke="#212529" stroke-width="2.5"/>
+<rect x="734.0" y="499.0" width="132" height="82" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<text x="800" y="538.0" font-size="21" font-weight="600" fill="#212529" text-anchor="middle" >Patient 4</text>
+<text x="800" y="562.0" font-size="15" font-weight="400" fill="#6c757d" text-anchor="middle" >hops 2 · via 1</text>
+<rect x="1045.0" y="490.0" width="150" height="100" rx="14" fill="#fff" stroke="#212529" stroke-width="2.5"/>
+<rect x="1054.0" y="499.0" width="132" height="82" rx="6" fill="#f8f9fa" stroke="#ced4da" stroke-width="1"/>
+<text x="1120" y="538.0" font-size="21" font-weight="600" fill="#212529" text-anchor="middle" >Patient 5</text>
+<text x="1120" y="562.0" font-size="15" font-weight="400" fill="#6c757d" text-anchor="middle" >hops 3 · via 4</text>
+<text x="330" y="290.0" font-size="16" font-weight="600" fill="#1864ab" text-anchor="middle" >bundle:</text>
+<text x="330" y="310.8" font-size="16" font-weight="600" fill="#1864ab" text-anchor="middle" >blobs of 1–5</text>
+<text x="330" y="458.0" font-size="16" font-weight="600" fill="#d9480f" text-anchor="middle" >Hub ACK</text>
+<text x="330" y="478.8" font-size="16" font-weight="600" fill="#d9480f" text-anchor="middle" >+ roster</text>
+<text x="960" y="200.0" font-size="16" font-weight="600" fill="#1864ab" text-anchor="middle" >blob of 3</text>
+<text x="960" y="612.0" font-size="16" font-weight="600" fill="#1864ab" text-anchor="middle" >blob of 5</text>
+<line x1="1290.0" y1="330.0" x2="1350.0" y2="330.0" stroke="#1864ab" stroke-width="3.5" marker-end="url(#a1864ab)"/>
+<text x="1362" y="336.0" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >sealed surveys,</text>
+<text x="1362" y="357.0" font-size="16" font-weight="400" fill="#6c757d" text-anchor="start" >toward the Hub</text>
+<line x1="1290.0" y1="405.0" x2="1350.0" y2="405.0" stroke="#d9480f" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ad9480f)"/>
+<text x="1362" y="411.0" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >ACKs + roster,</text>
+<text x="1362" y="432.0" font-size="16" font-weight="400" fill="#6c757d" text-anchor="start" >outward</text>
+<rect x="40" y="685" width="493" height="190" rx="16" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="64" y="723.0" font-size="21" font-weight="700" fill="#212529" text-anchor="start" >Routing</text>
+<text x="64" y="755.0" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >Every beacon adds hops (distance to</text>
+<text x="64" y="775.8" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >the Hub) and via (next neighbour).</text>
+<text x="64" y="796.6" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >hops = best neighbour + 1; a node</text>
+<text x="64" y="817.4" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >never routes through a node that</text>
+<text x="64" y="838.2" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >routes through it. Routes expire.</text>
+<rect x="558" y="685" width="493" height="190" rx="16" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="582" y="723.0" font-size="21" font-weight="700" fill="#212529" text-anchor="start" >Store-and-forward</text>
+<text x="582" y="755.0" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >A tablet collects from neighbours</text>
+<text x="582" y="775.8" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >farther from the Hub and hands over</text>
+<text x="582" y="796.6" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >its own blob plus relayed ones.</text>
+<text x="582" y="817.4" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >Relays keep copies only; the original</text>
+<text x="582" y="838.2" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >is deleted after the Hub's ACK returns.</text>
+<rect x="1076" y="685" width="493" height="190" rx="16" fill="#f8f9fa" stroke="#adb5bd" stroke-width="1.5"/>
+<text x="1100" y="723.0" font-size="21" font-weight="700" fill="#212529" text-anchor="start" >Sealed end to end</text>
+<text x="1100" y="755.0" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >Each blob is sealed (AES-GCM) by the</text>
+<text x="1100" y="775.8" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >tablet the patient used; relays</text>
+<text x="1100" y="796.6" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >forward it unchanged. The Hub checks</text>
+<text x="1100" y="817.4" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >every blob and stores each survey</text>
+<text x="1100" y="838.2" font-size="16" font-weight="400" fill="#212529" text-anchor="start" >once (dedup by transaction id).</text>
+</svg>

@@ -8,21 +8,23 @@
   },
   "citation": [
     "Mindell JA, Gould RA, Tikotzky L, Leichman ES, Walters RM. Norm-referenced scoring system for the Brief Infant Sleep Questionnaire – Revised (BISQ-R). Sleep Med. 2019;63:106-114. doi:10.1016/j.sleep.2019.05.010",
-    "Form: Avi Sadeh, D.Sc., Jodi A. Mindell, Ph.D., and Liat Tikotzky, Ph.D. Brief Infant Sleep Questionnaire – Revised, version Jan 2020. https://www.babysleep.com/bisq/"
+    "Form: Avi Sadeh, D.Sc., Jodi A. Mindell, Ph.D., and Liat Tikotzky, Ph.D. Brief Infant Sleep Questionnaire – Revised, version Jan 2020. https://www.babysleep.com/bisq/",
+    "Korean: unofficial AI-assisted translation (Claude) by the SurveyHub authors, not validated."
   ],
   "license": {
     "textIncluded": true,
     "url": "https://www.babysleep.com/bisq/",
     "note": {
-      "en": "Item wording: Avi Sadeh, D.Sc., Jodi A. Mindell, Ph.D., and Liat Tikotzky, Ph.D., Brief Infant Sleep Questionnaire – Revised, version Jan 2020. © Pediatric Sleep Council. The developers state: \"The BISQ-R is free for use and publicly available, although the original copyright must be maintained.\" This text is NOT covered by this repository's MIT licence. BISQ-R scores are calculated by the BISQ-R team (\"Scores are for research purposes only and are not for individual dissemination or clinical use\"), so this file defines no scores. No official Korean translation is listed by the developers; the Korean interface shows the English wording.",
-      "ko": "문항 문구: Avi Sadeh, Jodi A. Mindell, Liat Tikotzky, Brief Infant Sleep Questionnaire – Revised (2020년 1월판). © Pediatric Sleep Council. 개발자는 \"원 저작권 표시를 유지하는 조건으로 자유롭게 사용 가능\"하다고 밝히고 있으며, 이 문구는 저장소의 MIT 라이선스 적용 대상이 아닙니다. BISQ-R 점수는 개발팀이 산출하므로 이 파일에는 채점 규칙이 없습니다. 개발자가 공인한 한국어판이 없어 한국어 화면에서도 영어 문구가 표시됩니다."
+      "en": "Item wording: Avi Sadeh, D.Sc., Jodi A. Mindell, Ph.D., and Liat Tikotzky, Ph.D., Brief Infant Sleep Questionnaire – Revised, version Jan 2020. © Pediatric Sleep Council. The developers state: \"The BISQ-R is free for use and publicly available, although the original copyright must be maintained.\" This text is NOT covered by this repository's MIT licence. BISQ-R scores are calculated by the BISQ-R team (\"Scores are for research purposes only and are not for individual dissemination or clinical use\"), so this file defines no scores. The Korean wording is not an official or validated translation: it was machine-translated (AI, Claude) from the English form and checked against the study site's working Korean version.",
+      "ko": "문항: Avi Sadeh, D.Sc., Jodi A. Mindell, Ph.D., Liat Tikotzky, Ph.D., Brief Infant Sleep Questionnaire – Revised, version Jan 2020. © Pediatric Sleep Council. 원저작권 표시를 유지하는 조건으로 자유롭게 사용할 수 있으며, MIT 라이선스 대상이 아닙니다. 한국어 문구는 공식 번역이 아니며 타당화되지 않았습니다. AI(Claude)로 번역하고 연구 기관에서 쓰던 한국어 작업본을 참고해 다듬었습니다."
     }
   },
   "sections": [
     {
       "id": "family",
       "title": {
-        "en": "Please answer a few questions about your family."
+        "en": "Please answer a few questions about your family.",
+        "ko": "가족에 대한 몇 가지 질문에 답해 주세요."
       },
       "items": [
         {
@@ -30,31 +32,36 @@
           "type": "choice",
           "number": "1.",
           "text": {
-            "en": "What is your relationship to your child?"
+            "en": "What is your relationship to your child?",
+            "ko": "귀하와 자녀의 관계는 무엇입니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Mother"
+                "en": "Mother",
+                "ko": "엄마"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Father"
+                "en": "Father",
+                "ko": "아빠"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Grandparent"
+                "en": "Grandparent",
+                "ko": "조부모"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Other"
+                "en": "Other",
+                "ko": "기타"
               }
             }
           ]
@@ -64,37 +71,43 @@
           "type": "choice",
           "number": "2.",
           "text": {
-            "en": "What is the highest degree that you completed?"
+            "en": "What is the highest degree that you completed?",
+            "ko": "귀하의 최종 학력은 무엇입니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Less than high school/secondary"
+                "en": "Less than high school/secondary",
+                "ko": "고등학교 졸업 미만"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "High school/secondary"
+                "en": "High school/secondary",
+                "ko": "고등학교 졸업"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "College/university"
+                "en": "College/university",
+                "ko": "대학교 졸업"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Graduate (e.g., MS, MD, JD, Ph.D.)"
+                "en": "Graduate (e.g., MS, MD, JD, Ph.D.)",
+                "ko": "대학원 졸업 (예: 석사, 의사, 법학, 박사)"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Prefer not to answer"
+                "en": "Prefer not to answer",
+                "ko": "응답하지 않음"
               }
             }
           ]
@@ -104,12 +117,14 @@
           "type": "number",
           "number": "3.",
           "text": {
-            "en": "How old is your child (in months)?"
+            "en": "How old is your child (in months)?",
+            "ko": "자녀의 나이는 몇 개월입니까?"
           },
           "min": 0,
           "max": 72,
           "unit": {
-            "en": "months"
+            "en": "months",
+            "ko": "개월"
           }
         },
         {
@@ -117,25 +132,29 @@
           "type": "choice",
           "number": "4.",
           "text": {
-            "en": "Was your child premature (born before 37 weeks' gestation)?"
+            "en": "Was your child premature (born before 37 weeks' gestation)?",
+            "ko": "자녀가 조산아였습니까 (임신 37주 이전 출생)?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Yes"
+                "en": "Yes",
+                "ko": "예"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "No"
+                "en": "No",
+                "ko": "아니오"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "I don't know"
+                "en": "I don't know",
+                "ko": "모르겠음"
               }
             }
           ]
@@ -145,25 +164,29 @@
           "type": "choice",
           "number": "5.",
           "text": {
-            "en": "My child's biological sex is"
+            "en": "My child's biological sex is",
+            "ko": "자녀의 생물학적 성별은"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Male"
+                "en": "Male",
+                "ko": "남"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Female"
+                "en": "Female",
+                "ko": "여"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Intersex"
+                "en": "Intersex",
+                "ko": "간성"
               }
             }
           ]
@@ -173,7 +196,8 @@
           "type": "text",
           "number": "6.",
           "text": {
-            "en": "In which country/region do you currently reside?"
+            "en": "In which country/region do you currently reside?",
+            "ko": "현재 거주하는 국가/지역은 어디입니까?"
           }
         },
         {
@@ -181,55 +205,64 @@
           "type": "choice",
           "number": "7.",
           "text": {
-            "en": "How many nights per week are you involved with your child at bedtime and/or overnight?"
+            "en": "How many nights per week are you involved with your child at bedtime and/or overnight?",
+            "ko": "일주일에 며칠 밤, 자녀를 재우거나 밤 동안 돌보는 일에 관여하십니까?"
           },
           "options": [
             {
               "value": "0",
               "label": {
-                "en": "0"
+                "en": "0",
+                "ko": "0일"
               }
             },
             {
               "value": "1",
               "label": {
-                "en": "1"
+                "en": "1",
+                "ko": "1일"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "2"
+                "en": "2",
+                "ko": "2일"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "3"
+                "en": "3",
+                "ko": "3일"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "4"
+                "en": "4",
+                "ko": "4일"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "5"
+                "en": "5",
+                "ko": "5일"
               }
             },
             {
               "value": "6",
               "label": {
-                "en": "6"
+                "en": "6",
+                "ko": "6일"
               }
             },
             {
               "value": "7",
               "label": {
-                "en": "7"
+                "en": "7",
+                "ko": "7일"
               }
             }
           ]
@@ -239,7 +272,8 @@
     {
       "id": "sleep",
       "title": {
-        "en": "Please think about your child's sleep during the past two weeks in answering the following questions."
+        "en": "Please think about your child's sleep during the past two weeks in answering the following questions.",
+        "ko": "다음 질문에 답할 때 지난 2주 동안 자녀의 수면을 생각해 주세요."
       },
       "items": [
         {
@@ -247,7 +281,8 @@
           "type": "time",
           "number": "1.",
           "text": {
-            "en": "What time do you usually start your child's bedtime routine (start getting your child ready for bed)?"
+            "en": "What time do you usually start your child's bedtime routine (start getting your child ready for bed)?",
+            "ko": "자녀의 수면 의식(잠자리 준비)은 보통 몇 시에 시작합니까?"
           }
         },
         {
@@ -255,103 +290,120 @@
           "type": "multi",
           "number": "2.",
           "text": {
-            "en": "Which of the following usually occurs on most nights for your child in the hour before bedtime? (check all that apply)"
+            "en": "Which of the following usually occurs on most nights for your child in the hour before bedtime? (check all that apply)",
+            "ko": "대부분의 밤, 잠들기 전 한 시간 동안 자녀에게 보통 다음 중 어떤 일이 있습니까? (해당하는 것 모두 선택)"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Bath"
+                "en": "Bath",
+                "ko": "목욕"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Brush teeth"
+                "en": "Brush teeth",
+                "ko": "양치"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Massage"
+                "en": "Massage",
+                "ko": "마사지"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Play"
+                "en": "Play",
+                "ko": "놀이"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Read books/being read to"
+                "en": "Read books/being read to",
+                "ko": "책 읽기/책 읽어 주기"
               }
             },
             {
               "value": "6",
               "label": {
-                "en": "Cuddle"
+                "en": "Cuddle",
+                "ko": "안아 주기"
               }
             },
             {
               "value": "7",
               "label": {
-                "en": "Rock"
+                "en": "Rock",
+                "ko": "흔들어 주기"
               }
             },
             {
               "value": "8",
               "label": {
-                "en": "Say prayers"
+                "en": "Say prayers",
+                "ko": "기도하기"
               }
             },
             {
               "value": "9",
               "label": {
-                "en": "Watch television"
+                "en": "Watch television",
+                "ko": "TV 보기"
               }
             },
             {
               "value": "10",
               "label": {
-                "en": "Sing songs"
+                "en": "Sing songs",
+                "ko": "노래 부르기"
               }
             },
             {
               "value": "11",
               "label": {
-                "en": "Have dinner or a snack"
+                "en": "Have dinner or a snack",
+                "ko": "저녁 식사 또는 간식"
               }
             },
             {
               "value": "12",
               "label": {
-                "en": "Listen to music"
+                "en": "Listen to music",
+                "ko": "음악 듣기"
               }
             },
             {
               "value": "13",
               "label": {
-                "en": "Have a bottle, drink, or nurse"
+                "en": "Have a bottle, drink, or nurse",
+                "ko": "젖병, 음료 또는 모유 수유"
               }
             },
             {
               "value": "14",
               "label": {
-                "en": "Use or watch smartphone, tablet, or other electronics"
+                "en": "Use or watch smartphone, tablet, or other electronics",
+                "ko": "스마트폰, 태블릿 등 전자기기 사용/시청"
               }
             },
             {
               "value": "15",
               "label": {
-                "en": "Run around"
+                "en": "Run around",
+                "ko": "뛰어다니기"
               }
             },
             {
               "value": "16",
               "label": {
-                "en": "Other"
+                "en": "Other",
+                "ko": "기타"
               }
             }
           ]
@@ -361,55 +413,64 @@
           "type": "choice",
           "number": "3.",
           "text": {
-            "en": "In a typical week, how often does your child have the exact same bedtime routine?"
+            "en": "In a typical week, how often does your child have the exact same bedtime routine?",
+            "ko": "보통 일주일 중 자녀가 똑같은 수면 의식을 하는 날은 며칠입니까?"
           },
           "options": [
             {
               "value": "0",
               "label": {
-                "en": "0"
+                "en": "0",
+                "ko": "0일"
               }
             },
             {
               "value": "1",
               "label": {
-                "en": "1"
+                "en": "1",
+                "ko": "1일"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "2"
+                "en": "2",
+                "ko": "2일"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "3"
+                "en": "3",
+                "ko": "3일"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "4"
+                "en": "4",
+                "ko": "4일"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "5"
+                "en": "5",
+                "ko": "5일"
               }
             },
             {
               "value": "6",
               "label": {
-                "en": "6"
+                "en": "6",
+                "ko": "6일"
               }
             },
             {
               "value": "7",
               "label": {
-                "en": "7"
+                "en": "7",
+                "ko": "7일"
               }
             }
           ]
@@ -419,19 +480,22 @@
           "type": "choice",
           "number": "4.",
           "text": {
-            "en": "As part of your child's bedtime routine, does your child usually breastfeed or drink breastmilk?"
+            "en": "As part of your child's bedtime routine, does your child usually breastfeed or drink breastmilk?",
+            "ko": "수면 의식의 하나로, 자녀가 보통 모유 수유를 하거나 모유를 마십니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Yes"
+                "en": "Yes",
+                "ko": "예"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "No"
+                "en": "No",
+                "ko": "아니오"
               }
             }
           ]
@@ -441,31 +505,36 @@
           "type": "choice",
           "number": "5.",
           "text": {
-            "en": "In which room does your child usually fall asleep at bedtime?"
+            "en": "In which room does your child usually fall asleep at bedtime?",
+            "ko": "자녀는 밤에 잘 때 보통 어느 방에서 잠이 듭니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "In his/her own room"
+                "en": "In his/her own room",
+                "ko": "아이 방"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "In parents' room"
+                "en": "In parents' room",
+                "ko": "부모 방"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "In sibling's or other bedroom"
+                "en": "In sibling's or other bedroom",
+                "ko": "형제 방 또는 다른 침실"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "In another room of the house"
+                "en": "In another room of the house",
+                "ko": "집 안의 다른 방"
               }
             }
           ]
@@ -475,55 +544,64 @@
           "type": "choice",
           "number": "6.",
           "text": {
-            "en": "Where does your child usually fall asleep at bedtime?"
+            "en": "Where does your child usually fall asleep at bedtime?",
+            "ko": "자녀는 밤에 잘 때 보통 어디에서 잠이 듭니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Crib"
+                "en": "Crib",
+                "ko": "아기 침대"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Own bed (any size)"
+                "en": "Own bed (any size)",
+                "ko": "아이 침대 (크기 무관)"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Parents' bed"
+                "en": "Parents' bed",
+                "ko": "부모 침대"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Co-sleeper (attached to parents' bed)"
+                "en": "Co-sleeper (attached to parents' bed)",
+                "ko": "부모 침대에 붙인 아기 침대"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Bassinet/infant seat"
+                "en": "Bassinet/infant seat",
+                "ko": "요람/유아 시트"
               }
             },
             {
               "value": "6",
               "label": {
-                "en": "Swing/stroller"
+                "en": "Swing/stroller",
+                "ko": "그네/유모차"
               }
             },
             {
               "value": "7",
               "label": {
-                "en": "Parent's/adult's arms"
+                "en": "Parent's/adult's arms",
+                "ko": "부모(어른) 품"
               }
             },
             {
               "value": "8",
               "label": {
-                "en": "Other"
+                "en": "Other",
+                "ko": "기타"
               }
             }
           ]
@@ -533,25 +611,29 @@
           "type": "choice",
           "number": "7.",
           "text": {
-            "en": "How does your child usually fall asleep at bedtime?"
+            "en": "How does your child usually fall asleep at bedtime?",
+            "ko": "자녀는 밤에 잘 때 보통 어떻게 잠이 듭니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "While being held or rocked"
+                "en": "While being held or rocked",
+                "ko": "안기거나 흔들어 주는 동안"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "With an adult in the room, but not being held or rocked"
+                "en": "With an adult in the room, but not being held or rocked",
+                "ko": "어른이 방에 있지만 안거나 흔들어 주지 않음"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "On own (without an adult in the room)"
+                "en": "On own (without an adult in the room)",
+                "ko": "스스로 (방에 어른 없이)"
               }
             }
           ]
@@ -561,19 +643,22 @@
           "type": "choice",
           "number": "8.",
           "text": {
-            "en": "At bedtime, does your child usually fall asleep while breastfeeding, bottle feeding, or drinking from a sippy cup?"
+            "en": "At bedtime, does your child usually fall asleep while breastfeeding, bottle feeding, or drinking from a sippy cup?",
+            "ko": "밤에 잘 때 자녀가 보통 모유 수유, 젖병 수유 또는 빨대컵으로 마시는 동안 잠이 듭니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Yes"
+                "en": "Yes",
+                "ko": "예"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "No"
+                "en": "No",
+                "ko": "아니오"
               }
             }
           ]
@@ -583,19 +668,22 @@
           "type": "choice",
           "number": "9.",
           "text": {
-            "en": "Does your child usually fall asleep at bedtime with a pacifier?"
+            "en": "Does your child usually fall asleep at bedtime with a pacifier?",
+            "ko": "자녀가 밤에 잘 때 보통 노리개 젖꼭지(쪽쪽이)를 물고 잠이 듭니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Yes"
+                "en": "Yes",
+                "ko": "예"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "No"
+                "en": "No",
+                "ko": "아니오"
               }
             }
           ]
@@ -605,19 +693,22 @@
           "type": "choice",
           "number": "10.",
           "text": {
-            "en": "Are there usually electronics (e.g., television, smartphone, or tablet) on in the room while your child falls asleep at bedtime?"
+            "en": "Are there usually electronics (e.g., television, smartphone, or tablet) on in the room while your child falls asleep at bedtime?",
+            "ko": "자녀가 밤에 잠드는 동안 방 안에 보통 전자기기(예: TV, 스마트폰, 태블릿)가 켜져 있습니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Yes"
+                "en": "Yes",
+                "ko": "예"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "No"
+                "en": "No",
+                "ko": "아니오"
               }
             }
           ]
@@ -627,43 +718,50 @@
           "type": "choice",
           "number": "11.",
           "text": {
-            "en": "Who puts your child to bed at bedtime?"
+            "en": "Who puts your child to bed at bedtime?",
+            "ko": "밤에 누가 자녀를 재웁니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Only mother"
+                "en": "Only mother",
+                "ko": "엄마만"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Usually mother"
+                "en": "Usually mother",
+                "ko": "주로 엄마"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Two parents equally"
+                "en": "Two parents equally",
+                "ko": "부모가 똑같이"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Usually father/partner"
+                "en": "Usually father/partner",
+                "ko": "주로 아빠/파트너"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Only father/partner"
+                "en": "Only father/partner",
+                "ko": "아빠/파트너만"
               }
             },
             {
               "value": "6",
               "label": {
-                "en": "Usually someone else"
+                "en": "Usually someone else",
+                "ko": "주로 다른 사람"
               }
             }
           ]
@@ -673,7 +771,8 @@
           "type": "time",
           "number": "12.",
           "text": {
-            "en": "What time do you usually put your child to bed at night (lights out)?"
+            "en": "What time do you usually put your child to bed at night (lights out)?",
+            "ko": "밤에 보통 몇 시에 자녀를 재웁니까 (불을 끄는 시각)?"
           }
         },
         {
@@ -681,55 +780,64 @@
           "type": "choice",
           "number": "13.",
           "text": {
-            "en": "In a typical week, how often does your child have the same bedtime (within 15 minutes)?"
+            "en": "In a typical week, how often does your child have the same bedtime (within 15 minutes)?",
+            "ko": "보통 일주일 중 자녀가 같은 시각(15분 이내)에 잠자리에 드는 날은 며칠입니까?"
           },
           "options": [
             {
               "value": "0",
               "label": {
-                "en": "0"
+                "en": "0",
+                "ko": "0일"
               }
             },
             {
               "value": "1",
               "label": {
-                "en": "1"
+                "en": "1",
+                "ko": "1일"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "2"
+                "en": "2",
+                "ko": "2일"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "3"
+                "en": "3",
+                "ko": "3일"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "4"
+                "en": "4",
+                "ko": "4일"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "5"
+                "en": "5",
+                "ko": "5일"
               }
             },
             {
               "value": "6",
               "label": {
-                "en": "6"
+                "en": "6",
+                "ko": "6일"
               }
             },
             {
               "value": "7",
               "label": {
-                "en": "7"
+                "en": "7",
+                "ko": "7일"
               }
             }
           ]
@@ -739,37 +847,43 @@
           "type": "choice",
           "number": "14.",
           "text": {
-            "en": "Typically, how difficult is bedtime?"
+            "en": "Typically, how difficult is bedtime?",
+            "ko": "보통 자녀를 재우는 일이 얼마나 어렵습니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Very easy"
+                "en": "Very easy",
+                "ko": "매우 쉬움"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Somewhat easy"
+                "en": "Somewhat easy",
+                "ko": "약간 쉬움"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Neither easy nor difficult"
+                "en": "Neither easy nor difficult",
+                "ko": "쉽지도 어렵지도 않음"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Somewhat difficult"
+                "en": "Somewhat difficult",
+                "ko": "약간 어려움"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Very difficult"
+                "en": "Very difficult",
+                "ko": "매우 어려움"
               }
             }
           ]
@@ -779,7 +893,8 @@
           "type": "duration",
           "number": "15.",
           "text": {
-            "en": "How long does it usually take your child to fall asleep?"
+            "en": "How long does it usually take your child to fall asleep?",
+            "ko": "자녀가 잠드는 데 보통 얼마나 걸립니까?"
           }
         },
         {
@@ -787,31 +902,36 @@
           "type": "choice",
           "number": "16.",
           "text": {
-            "en": "In what room does your child sleep for most of the night?"
+            "en": "In what room does your child sleep for most of the night?",
+            "ko": "자녀는 밤의 대부분을 어느 방에서 잡니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "In his/her own room"
+                "en": "In his/her own room",
+                "ko": "아이 방"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "In parents' room"
+                "en": "In parents' room",
+                "ko": "부모 방"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "In sibling's or other bedroom"
+                "en": "In sibling's or other bedroom",
+                "ko": "형제 방 또는 다른 침실"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "In another room of the house"
+                "en": "In another room of the house",
+                "ko": "집 안의 다른 방"
               }
             }
           ]
@@ -821,49 +941,57 @@
           "type": "choice",
           "number": "17.",
           "text": {
-            "en": "Where does your child sleep for most of the night?"
+            "en": "Where does your child sleep for most of the night?",
+            "ko": "자녀는 밤의 대부분을 어디에서 잡니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Crib"
+                "en": "Crib",
+                "ko": "아기 침대"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Own bed (any size)"
+                "en": "Own bed (any size)",
+                "ko": "아이 침대 (크기 무관)"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Parents' bed"
+                "en": "Parents' bed",
+                "ko": "부모 침대"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Co-sleeper (attached to parents' bed)"
+                "en": "Co-sleeper (attached to parents' bed)",
+                "ko": "부모 침대에 붙인 아기 침대"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Bassinet/infant seat"
+                "en": "Bassinet/infant seat",
+                "ko": "요람/유아 시트"
               }
             },
             {
               "value": "6",
               "label": {
-                "en": "Swing/stroller"
+                "en": "Swing/stroller",
+                "ko": "그네/유모차"
               }
             },
             {
               "value": "7",
               "label": {
-                "en": "Other"
+                "en": "Other",
+                "ko": "기타"
               }
             }
           ]
@@ -873,25 +1001,29 @@
           "type": "choice",
           "number": "18.",
           "text": {
-            "en": "In what position does your child sleep most of the time?"
+            "en": "In what position does your child sleep most of the time?",
+            "ko": "자녀는 대부분의 시간 동안 어떤 자세로 잡니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "On his/her belly"
+                "en": "On his/her belly",
+                "ko": "엎드려서"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "On his/her side"
+                "en": "On his/her side",
+                "ko": "옆으로"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "On his/her back"
+                "en": "On his/her back",
+                "ko": "바로 누워서"
               }
             }
           ]
@@ -901,12 +1033,14 @@
           "type": "number",
           "number": "19.",
           "text": {
-            "en": "How many times does your child usually wake during the night?"
+            "en": "How many times does your child usually wake during the night?",
+            "ko": "자녀는 보통 밤에 몇 번 깹니까?"
           },
           "min": 0,
           "max": 30,
           "unit": {
-            "en": "times per night"
+            "en": "times per night",
+            "ko": "회/밤"
           }
         },
         {
@@ -914,97 +1048,113 @@
           "type": "multi",
           "number": "20.",
           "text": {
-            "en": "When your child wakes up during the night, what do you usually do? (check all that apply)"
+            "en": "When your child wakes up during the night, what do you usually do? (check all that apply)",
+            "ko": "자녀가 밤에 깨면 귀하는 보통 어떻게 하십니까? (해당하는 것 모두 선택)"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Pick up my child and hold/rock him/her until child falls asleep"
+                "en": "Pick up my child and hold/rock him/her until child falls asleep",
+                "ko": "아이를 안아 올려 잠들 때까지 안거나 흔들어 줌"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Pick up my child and put him/her back down while still awake"
+                "en": "Pick up my child and put him/her back down while still awake",
+                "ko": "아이를 안아 올렸다가 아직 깨어 있을 때 다시 눕힘"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Rub or pat my child but do not pick up or take out of crib/bed"
+                "en": "Rub or pat my child but do not pick up or take out of crib/bed",
+                "ko": "안아 올리거나 침대에서 꺼내지 않고 문지르거나 토닥여 줌"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Lie next to my child in his/her room/bed"
+                "en": "Lie next to my child in his/her room/bed",
+                "ko": "아이 방/침대에서 아이 옆에 누움"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Bottle feed or give a sippy cup to put my child back to sleep"
+                "en": "Bottle feed or give a sippy cup to put my child back to sleep",
+                "ko": "다시 재우려고 젖병이나 빨대컵을 줌"
               }
             },
             {
               "value": "6",
               "label": {
-                "en": "Breastfeed/nurse my child back to sleep"
+                "en": "Breastfeed/nurse my child back to sleep",
+                "ko": "다시 재우려고 모유 수유함"
               }
             },
             {
               "value": "7",
               "label": {
-                "en": "Give my child a pacifier"
+                "en": "Give my child a pacifier",
+                "ko": "노리개 젖꼭지(쪽쪽이)를 줌"
               }
             },
             {
               "value": "8",
               "label": {
-                "en": "Change diaper"
+                "en": "Change diaper",
+                "ko": "기저귀를 갈아 줌"
               }
             },
             {
               "value": "9",
               "label": {
-                "en": "Comfort my child verbally but don't pick up my child or take out of crib/bed"
+                "en": "Comfort my child verbally but don't pick up my child or take out of crib/bed",
+                "ko": "안아 올리거나 침대에서 꺼내지 않고 말로 달래 줌"
               }
             },
             {
               "value": "10",
               "label": {
-                "en": "Bring child into my bed"
+                "en": "Bring child into my bed",
+                "ko": "아이를 내 침대로 데려옴"
               }
             },
             {
               "value": "11",
               "label": {
-                "en": "Let my child cry and fall back to sleep by him/herself"
+                "en": "Let my child cry and fall back to sleep by him/herself",
+                "ko": "아이가 울다가 스스로 다시 잠들게 둠"
               }
             },
             {
               "value": "12",
               "label": {
-                "en": "Give my child a few minutes to see if he/she falls back to sleep"
+                "en": "Give my child a few minutes to see if he/she falls back to sleep",
+                "ko": "다시 잠드는지 몇 분 기다려 봄"
               }
             },
             {
               "value": "13",
               "label": {
-                "en": "Play with my child, watch TV, or use/show smartphone/tablet"
+                "en": "Play with my child, watch TV, or use/show smartphone/tablet",
+                "ko": "아이와 놀아 주거나 TV를 보거나 스마트폰/태블릿을 사용/보여 줌"
               }
             },
             {
               "value": "14",
               "label": {
-                "en": "Sing to my child"
+                "en": "Sing to my child",
+                "ko": "노래를 불러 줌"
               }
             },
             {
               "value": "15",
               "label": {
-                "en": "None of these"
+                "en": "None of these",
+                "ko": "해당 없음"
               }
             }
           ]
@@ -1014,43 +1164,50 @@
           "type": "choice",
           "number": "21.",
           "text": {
-            "en": "Who responds when your child wakes up during the night?"
+            "en": "Who responds when your child wakes up during the night?",
+            "ko": "자녀가 밤에 깨면 누가 반응합니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Only mother"
+                "en": "Only mother",
+                "ko": "엄마만"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Usually mother"
+                "en": "Usually mother",
+                "ko": "주로 엄마"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Two parents equally"
+                "en": "Two parents equally",
+                "ko": "부모가 똑같이"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Usually father/partner"
+                "en": "Usually father/partner",
+                "ko": "주로 아빠/파트너"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Only father/partner"
+                "en": "Only father/partner",
+                "ko": "아빠/파트너만"
               }
             },
             {
               "value": "6",
               "label": {
-                "en": "Usually someone else"
+                "en": "Usually someone else",
+                "ko": "주로 다른 사람"
               }
             }
           ]
@@ -1060,7 +1217,8 @@
           "type": "duration",
           "number": "22.",
           "text": {
-            "en": "How much total time during the NIGHT is your child usually awake (between when your child goes to bed and wakes for the day)?"
+            "en": "How much total time during the NIGHT is your child usually awake (between when your child goes to bed and wakes for the day)?",
+            "ko": "밤 동안(잠자리에 들어서 아침에 일어날 때까지) 자녀가 깨어 있는 시간은 보통 모두 얼마입니까?"
           }
         },
         {
@@ -1068,7 +1226,8 @@
           "type": "duration",
           "number": "23.",
           "text": {
-            "en": "What is the longest stretch of time that your child is asleep during the NIGHT without waking up?"
+            "en": "What is the longest stretch of time that your child is asleep during the NIGHT without waking up?",
+            "ko": "밤 동안 자녀가 깨지 않고 계속 자는 가장 긴 시간은 얼마입니까?"
           }
         },
         {
@@ -1076,31 +1235,36 @@
           "type": "choice",
           "number": "24.",
           "text": {
-            "en": "Does your child snore during sleep?"
+            "en": "Does your child snore during sleep?",
+            "ko": "자녀가 잘 때 코를 곱니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Never (or only when sick or has a cold)"
+                "en": "Never (or only when sick or has a cold)",
+                "ko": "전혀 골지 않음 (또는 아프거나 감기에 걸렸을 때만)"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Only occasionally"
+                "en": "Only occasionally",
+                "ko": "가끔만"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Less than 3 times a week"
+                "en": "Less than 3 times a week",
+                "ko": "주 3회 미만"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "3 times a week or more"
+                "en": "3 times a week or more",
+                "ko": "주 3회 이상"
               }
             }
           ]
@@ -1110,7 +1274,8 @@
           "type": "time",
           "number": "25.",
           "text": {
-            "en": "What time does your child wake up in the morning?"
+            "en": "What time does your child wake up in the morning?",
+            "ko": "자녀는 아침에 몇 시에 일어납니까?"
           }
         },
         {
@@ -1118,7 +1283,8 @@
           "type": "duration",
           "number": "26.",
           "text": {
-            "en": "How much total time does your child spend sleeping during the NIGHT (between when your child goes to bed and wakes for the day)?"
+            "en": "How much total time does your child spend sleeping during the NIGHT (between when your child goes to bed and wakes for the day)?",
+            "ko": "밤 동안(잠자리에 들어서 아침에 일어날 때까지) 자녀가 자는 시간은 모두 얼마입니까?"
           }
         },
         {
@@ -1126,49 +1292,57 @@
           "type": "choice",
           "number": "27.",
           "text": {
-            "en": "Where does your child usually wake up in the morning?"
+            "en": "Where does your child usually wake up in the morning?",
+            "ko": "자녀는 아침에 보통 어디에서 깹니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Crib"
+                "en": "Crib",
+                "ko": "아기 침대"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Own bed (any size)"
+                "en": "Own bed (any size)",
+                "ko": "아이 침대 (크기 무관)"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Parents' bed"
+                "en": "Parents' bed",
+                "ko": "부모 침대"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Co-sleeper (attached to parents' bed)"
+                "en": "Co-sleeper (attached to parents' bed)",
+                "ko": "부모 침대에 붙인 아기 침대"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Bassinet/infant seat"
+                "en": "Bassinet/infant seat",
+                "ko": "요람/유아 시트"
               }
             },
             {
               "value": "6",
               "label": {
-                "en": "Swing/stroller"
+                "en": "Swing/stroller",
+                "ko": "그네/유모차"
               }
             },
             {
               "value": "7",
               "label": {
-                "en": "Other"
+                "en": "Other",
+                "ko": "기타"
               }
             }
           ]
@@ -1178,37 +1352,43 @@
           "type": "choice",
           "number": "28.",
           "text": {
-            "en": "How well does your child usually sleep at night?"
+            "en": "How well does your child usually sleep at night?",
+            "ko": "자녀는 보통 밤에 얼마나 잘 잡니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Very well"
+                "en": "Very well",
+                "ko": "매우 잘 잠"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Well"
+                "en": "Well",
+                "ko": "잘 잠"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Fairly well"
+                "en": "Fairly well",
+                "ko": "그런대로 잘 잠"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Poorly"
+                "en": "Poorly",
+                "ko": "잘 못 잠"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Very poorly"
+                "en": "Very poorly",
+                "ko": "매우 못 잠"
               }
             }
           ]
@@ -1218,37 +1398,43 @@
           "type": "choice",
           "number": "29.",
           "text": {
-            "en": "How would you rate your child's mood when he/she wakes up in the morning?"
+            "en": "How would you rate your child's mood when he/she wakes up in the morning?",
+            "ko": "아침에 일어났을 때 자녀의 기분은 어떻습니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Very happy"
+                "en": "Very happy",
+                "ko": "매우 기분 좋음"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Somewhat happy"
+                "en": "Somewhat happy",
+                "ko": "약간 기분 좋음"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Neutral"
+                "en": "Neutral",
+                "ko": "보통"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Somewhat fussy"
+                "en": "Somewhat fussy",
+                "ko": "약간 보챔"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Very fussy"
+                "en": "Very fussy",
+                "ko": "매우 보챔"
               }
             }
           ]
@@ -1258,12 +1444,14 @@
           "type": "number",
           "number": "30.",
           "text": {
-            "en": "On a typical DAY, how many naps does your child take (between when your child wakes for the day and goes to bed at night)?"
+            "en": "On a typical DAY, how many naps does your child take (between when your child wakes for the day and goes to bed at night)?",
+            "ko": "보통 낮 동안(아침에 일어나서 밤에 잠자리에 들 때까지) 자녀는 낮잠을 몇 번 잡니까?"
           },
           "min": 0,
           "max": 10,
           "unit": {
-            "en": "naps"
+            "en": "naps",
+            "ko": "회"
           }
         },
         {
@@ -1271,7 +1459,8 @@
           "type": "duration",
           "number": "31.",
           "text": {
-            "en": "How much total time does your child spend sleeping during the DAY (between when your child wakes for the day and goes to bed at night)?"
+            "en": "How much total time does your child spend sleeping during the DAY (between when your child wakes for the day and goes to bed at night)?",
+            "ko": "낮 동안(아침에 일어나서 밤에 잠자리에 들 때까지) 자녀가 자는 시간은 모두 얼마입니까?"
           }
         },
         {
@@ -1279,37 +1468,43 @@
           "type": "choice",
           "number": "32.",
           "text": {
-            "en": "Do you consider your child's sleep a problem?"
+            "en": "Do you consider your child's sleep a problem?",
+            "ko": "자녀의 수면이 문제라고 생각하십니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Not a problem at all"
+                "en": "Not a problem at all",
+                "ko": "전혀 문제 아님"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "A very small problem"
+                "en": "A very small problem",
+                "ko": "아주 작은 문제"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "A small problem"
+                "en": "A small problem",
+                "ko": "작은 문제"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "A moderate problem"
+                "en": "A moderate problem",
+                "ko": "어느 정도 문제"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "A serious problem"
+                "en": "A serious problem",
+                "ko": "심각한 문제"
               }
             }
           ]
@@ -1319,37 +1514,43 @@
           "type": "choice",
           "number": "33.",
           "text": {
-            "en": "How confident do you feel about managing your child's sleep?"
+            "en": "How confident do you feel about managing your child's sleep?",
+            "ko": "자녀의 수면을 다루는 데 얼마나 자신이 있습니까?"
           },
           "options": [
             {
               "value": "1",
               "label": {
-                "en": "Very confident"
+                "en": "Very confident",
+                "ko": "매우 자신 있음"
               }
             },
             {
               "value": "2",
               "label": {
-                "en": "Somewhat confident"
+                "en": "Somewhat confident",
+                "ko": "약간 자신 있음"
               }
             },
             {
               "value": "3",
               "label": {
-                "en": "Neutral"
+                "en": "Neutral",
+                "ko": "보통"
               }
             },
             {
               "value": "4",
               "label": {
-                "en": "Somewhat unsure"
+                "en": "Somewhat unsure",
+                "ko": "약간 자신 없음"
               }
             },
             {
               "value": "5",
               "label": {
-                "en": "Very unsure"
+                "en": "Very unsure",
+                "ko": "매우 자신 없음"
               }
             }
           ]

@@ -128,7 +128,8 @@ class SurveyScoringTest {
     @Test
     fun labels_decode_choices_none_and_durations() {
         assertEquals("2 (Somewhat easy)", SurveyScoring.label(bisq, "Q14", "2", "en"))
-        assertEquals("2 (Somewhat easy)", SurveyScoring.label(bisq, "Q14", "2", "ko")) // no Korean: falls back to English
+        assertEquals("2 (약간 쉬움)", SurveyScoring.label(bisq, "Q14", "2", "ko"))
+        assertEquals("2 (Somewhat easy)", SurveyScoring.label(bisq, "Q14", "2", "ja")) // no Japanese: falls back to English
         assertEquals("1 (Bath) / 5 (Read books/being read to)", SurveyScoring.label(bisq, "Q2", "1,5", "en"))
         assertEquals("9:30", SurveyScoring.label(bisq, "Q26", "570", "en"))
         assertEquals("none", SurveyScoring.label(cshq, "34", "none", "en")) // licensed: label not shipped
