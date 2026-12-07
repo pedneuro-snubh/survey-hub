@@ -8,7 +8,7 @@ and where to obtain the rest.
 
 | Survey file | What is in this repo | Licence of the wording | Where to get it |
 |---|---|---|---|
-| `BISQ-R.json` | Full English wording, unofficial AI-assisted Korean translation, no scoring | © Pediatric Sleep Council. Free to use, but the copyright must be kept. **Not MIT.** | https://www.babysleep.com/bisq/ |
+| `BISQ-R.json` | Full English wording, no scoring | © Pediatric Sleep Council. Free to use, but the copyright must be kept. **Not MIT.** | https://www.babysleep.com/bisq/ |
 | `HA-DAYS.json` | Full wording (Korean original + our English translation) and scoring | MIT, released with this repo | This repo |
 | `CSHQ.json` | Structure and official scoring only | © Judith A. Owens | Contact the developer; Korean K-CSHQ: contact its authors |
 | `PDSS.json` | Structure and official scoring only | © the authors (Drake et al., 2003) | Appendix of the original paper (doi:10.1093/sleep/26.4.455); ask the authors before redistributing |
@@ -48,10 +48,9 @@ file's `citation` and `license` fields give the full references.
   migraines in children. *Neurology.* 2001;57(11):2034-2039.
   doi:10.1212/WNL.57.11.2034.
 
-There is no official Korean BISQ-R. The Korean wording in `BISQ-R.json` is an
-**unofficial, AI-assisted translation** (Claude), checked against the study
-site's working Korean version. It has not been validated; check it with a
-native speaker, or replace it, before research use.
+There is no official Korean BISQ-R, so this repo ships it in English only. On a
+tablet set to Korean, BISQ-R items appear in English. To use your own
+translation, add it under `"ko"` in each `text` and `label` field.
 
 ## Software
 
