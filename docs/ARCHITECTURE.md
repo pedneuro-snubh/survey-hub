@@ -41,7 +41,10 @@ Everything that can be tested without Android is: `protocol` and most of
    grey (none).
 7. **Export.** A few seconds after new data, the Hub rewrites
    `exports/<date>/surveyhub_<date>.xlsx` (`ExportWorkbooks`, pure-Kotlin xlsx writer).
-8. **Purge.** Deleting that folder purges that day from the Hub.
+8. **Archive (staff).** Staff copy the export folders to approved storage,
+   typically weekly, and compile them into one database workbook. This step is
+   outside the apps.
+9. **Purge.** Deleting that folder purges that day from the Hub.
 
 ## Bluetooth session
 

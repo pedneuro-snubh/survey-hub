@@ -84,3 +84,7 @@ Codebook ([ADDING_A_SURVEY.md](ADDING_A_SURVEY.md#how-a-survey-is-exported)).
 
 **Deleting a day's folder from `exports/` also deletes that day's answers from
 the Hub.** Copy the workbook to your research storage first.
+
+A routine that works: once a week, copy that week's export folders to approved
+storage (for example a desktop PC), add them to one cumulative database
+workbook, then delete them on the Hub.

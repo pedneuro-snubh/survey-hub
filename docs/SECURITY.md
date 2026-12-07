@@ -44,7 +44,8 @@ The device id is part of the nonce, so the Hub can tell who sealed a batch.
 | Relay tablet (mesh) | Sealed copies of other tablets' answers | Deleted when the Hub's confirmation arrives. |
 | Hub | Patient list | Replaced by the next roster. |
 | Hub | Answers and scores | You delete that day's folder in `exports/`. The Hub then purges that day. |
-| Export folder | Workbooks | Your responsibility. Move them to approved storage. |
+| Export folder | Workbooks | Your responsibility. Move them to approved storage (e.g. weekly to a desktop PC). |
+| Compiled database (your storage) | All weeks' workbooks combined | Your institution's retention rules. |
 
 Neither app requests the `INTERNET` permission, so they cannot reach a network; there are no analytics. Android backups are
 off for both apps (`allowBackup="false"` in the manifests).

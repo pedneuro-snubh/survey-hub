@@ -17,9 +17,11 @@ finished product: any department, any questionnaires, any Android tablets.
 ```
  patient tablets (kiosk)            Hub tablet (staff)
  ┌──────────┐                     ┌────────────────────┐
- │ survey   │ ── Bluetooth LE ──▶ │ score · dashboard  │ ──▶ exports/2025-01-06/
- │ (offline)│ ◀── patient list ── │ roster import      │       surveyhub_2025-01-06.xlsx
- └──────────┘                     └────────────────────┘ ◀── imports/2025-01-06_roster.csv
+ │ survey   │ ── Bluetooth LE ──▶ │ score · dashboard  │ ◀── imports/2025-01-06_roster.csv
+ │ (offline)│ ◀── patient list ── │ roster import      │ ──▶ exports/2025-01-06/surveyhub_2025-01-06.xlsx
+ └──────────┘                     └────────────────────┘        │ weekly, by staff
+                                                                ▼
+                                                    desktop PC: one database (.xlsx)
 ```
 
 ## What you get
@@ -58,6 +60,10 @@ official scoring are included, with links to obtain them. See
 6. **Score and export.** The Hub scores each survey with the instrument's
    official rules, shows per-patient status on a dashboard, and writes one
    workbook per day: raw answers, scores and a codebook.
+7. **Archive and compile (staff, outside the apps).** Each week, staff copy the
+   export folders to approved storage such as a desktop PC, compile them into
+   one database workbook, and delete them on the Hub, which purges the Hub's
+   copy. In the clinic described in our paper, a nurse does this by hand.
 
 **Bluetooth.** Every patient tablet advertises a 5-byte beacon (id, flags,
 roster version, and two route fields used by the mesh). The Hub connects only
@@ -162,7 +168,8 @@ docs/         guides (English; Korean in docs/ko/)
 
 Answers are stored on the tablet first, sent encrypted, and **deleted from the
 tablet once the Hub confirms receipt**. The Hub keeps them until you delete
-that day's export folder, at which point the Hub purges them too. Scores are
+that day's export folder, at which point the Hub purges them too. After that,
+the only copy is the one staff moved to approved storage (see step 7). Scores are
 computed and shown only on the Hub, never to patients. Only use synthetic data
 in issues and pull requests. Details are in [docs/SECURITY.md](docs/SECURITY.md).
 This software is not a certified medical device; you are responsible for your

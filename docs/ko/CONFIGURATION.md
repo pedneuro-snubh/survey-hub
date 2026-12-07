@@ -84,3 +84,6 @@ config/surveys/*.json      one file per questionnaire (docs/ADDING_A_SURVEY.md)
 
 **`exports/`에서 특정 날짜의 폴더를 삭제하면 그날의 응답도 허브에서 삭제됩니다.**
 먼저 워크북을 연구용 저장소에 복사하십시오.
+
+권장 방식: 매주 한 번 그 주의 내보내기 폴더를 승인된 저장소(예: 데스크톱 PC)로
+복사해 하나의 누적 데이터베이스 통합 문서에 합친 뒤, 허브에서 삭제합니다.

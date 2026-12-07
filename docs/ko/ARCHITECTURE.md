@@ -41,7 +41,9 @@ config/    data           surveys, survey sets, clinic settings (packaged into b
 7. **내보내기.** 새 데이터가 들어오고 몇 초 뒤 허브가
    `exports/<date>/surveyhub_<date>.xlsx`를 다시 씁니다(`ExportWorkbooks`, 순수
    Kotlin xlsx 작성기).
-8. **삭제.** 그 폴더를 삭제하면 해당 날짜의 데이터가 허브에서 삭제됩니다.
+8. **보관(직원).** 직원이 내보내기 폴더를 승인된 저장소로 복사하고(보통 매주),
+   하나의 데이터베이스 통합 문서로 취합합니다. 이 단계는 앱 밖에서 이뤄집니다.
+9. **삭제.** 그 폴더를 삭제하면 해당 날짜의 데이터가 허브에서 삭제됩니다.
 
 ## 블루투스 세션
 
