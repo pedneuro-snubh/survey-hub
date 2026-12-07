@@ -48,9 +48,9 @@ deliver a few bytes less than they negotiate, which corrupts a frame (seen as
 `transport/src/main/kotlin/org/surveyhub/transport/BleGatt.kt`
 (`chunkSize(mtu) = mtu - 8`); increase it if you see that error.
 
-**Range.** Expect roughly 10–30 m indoors, less through walls. If tablets sit
-outside the Hub's range, turn on the [relay mesh](MESH.md) before buying a
-second Hub.
+**Range.** Expect roughly 10–30 m indoors, less through walls; plan for 10 m.
+If tablets sit farther from the Hub, turn on the [relay mesh](MESH.md#when-to-use-it)
+before buying a second Hub.
 
 ## Useful adb commands
 

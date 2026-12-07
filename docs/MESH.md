@@ -13,6 +13,21 @@ the other way.
    0        1 hop       2 hops      3 hops
 ```
 
+## When to use it
+
+Bluetooth LE reaches roughly 10–30 m indoors,
+depending on walls, people and the tablet model. Plan for **10 m**:
+
+| Waiting area | Use |
+|---|---|
+| One open room, every patient tablet within about 10 m of the Hub and in its line of sight (e.g. a room up to about 20 m across, with the Hub in the middle) | **Hub-and-spoke** (default) |
+| A longer room, or any tablet more than about 10 m from the Hub | **Relay mesh**. Every far tablet needs another tablet within about 10 m that is closer to the Hub. |
+| Tablets in separate rooms, behind walls or along a corridor | **Relay mesh**, with a tablet near each doorway or corner |
+
+These are starting points, not guarantees. Check on site with every tablet in
+its final place: fill in a test survey on each tablet and confirm it reaches
+the Hub dashboard within a minute or two.
+
 ## Turning it on
 
 In `config/clinic.json`:
