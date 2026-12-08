@@ -14,15 +14,11 @@ This repository is the reference implementation that accompanies our paper.
 It is meant as a **starting point you adapt**, not a
 finished product: any department, any questionnaires, any Android tablets.
 
-```
- patient tablets (kiosk)            Hub tablet (staff)
- ┌──────────┐                     ┌────────────────────┐
- │ survey   │ ── Bluetooth LE ──▶ │ score · dashboard  │ ◀── imports/2025-01-06_roster.csv
- │ (offline)│ ◀── patient list ── │ roster import      │ ──▶ exports/2025-01-06/surveyhub_2025-01-06.xlsx
- └──────────┘                     └────────────────────┘        │ weekly, by staff
-                                                                ▼
-                                                    desktop PC: one database (.xlsx)
-```
+![A. Data path: rosters go from a desktop PC to the Hub by USB, the Hub sends them to patient tablets over Bluetooth, questionnaires come back over Bluetooth, and daily files go back to the desktop PC weekly. B. Hub-and-spoke: patient tablets in the Hub's range connect directly. C. Mesh relay: tablets out of range pass data through other tablets](docs/images/fig_overview.png)
+
+*A. Data path (1 rosters in, 2 roster to tablets, 3 questionnaires to the Hub, 4 daily files out).
+B. Hub-and-spoke, the default. C. Mesh relay, the alternative option. Blue: questionnaires toward the
+Hub; orange dashed: roster and acknowledgements toward the tablets; dashed circle: the Hub's Bluetooth range.*
 
 ## What you get
 
@@ -42,6 +38,13 @@ Six example questionnaires (pediatric sleep and headache) are included. Two
 ship with their wording. Four are licensed, so only their structure and
 official scoring are included, with links to obtain them. See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Screens
+
+<img src="docs/images/fig_screens.png" width="520" alt="A. Patient questionnaire screen. B. Physician dashboard. C. Nurse synchronization check">
+
+*A. Patient questionnaire. B. Physician dashboard. C. Nurse synchronization check. From the clinic
+deployment described in our paper; fictional patients, user-interface text translated from Korean.*
 
 ## How it works
 
